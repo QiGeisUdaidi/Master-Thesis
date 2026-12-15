@@ -1,0 +1,29 @@
+I want to build a Wuzhen Tourism website.
+
+When someone opens the site, they arrive at the Homepage, which serves as a central introduction to Wuzhen, a historic water town in China and a National 5A tourist attraction with 1300 years of history.
+
+The Homepage has a prominent top navigation menu with the labels History, Vacation Resort, Culture, MICE, Interactive Experience, Bulletin, and Travel Tips. A visible “Book Now!” button is also included in the header.
+
+The Homepage should introduce Wuzhen through an attractive tourism-focused layout that highlights its history, cultural heritage, accommodations, activities, events, and travel information.
+
+The Homepage should clearly present:
+
+• A featured introduction to Wuzhen as a historic water town and National 5A tourist attraction with 1300 years of history.
+
+• History topics including Overview, Brief History, Celebrities, and Folk Customs.
+
+• A featured celebrities area with portrait cards for Xu Changming (1929—2018), Muxin (1927-2011), Pan Lang (1911—1981), and Zhang Qinqiu (1904—1968).
+
+• Vacation Resort categories including Accommodation, Food and Souvenirs, Recreation, Souvenirs, and Wu Village.
+
+• Accommodation highlights organized into Vacation Resorts, Boutique Hotels, Wuzhen Guest House, Inns, and Youth Hostels.
+
+• Culture topics including Cultural Activity, Wuzhen Theatre Festival, Wuzhen International Contemporary Art Exhibition, Wuzhen International Future Visual Arts Project, and Muxin Art Museum.
+
+• A cultural events overview divided into Current Events and Past Events, with activity images, titles, dates, and brief descriptions.
+
+• A Bulletin or news highlights area featuring stories such as “Sleep on the ‘Embankment’, Enjoy Young Social Space” and “Wuzhen Morning Tea Guests: As soon as the water opens, the tea is brewed,” with thumbnail images, tags, excerpts, and publication dates.
+
+• Clearly visible references to MICE, Interactive Experience, and Travel Tips as part of the main tourism overview.
+
+The Homepage serves as the central overview of Wuzhen Tourism and presents its destinations, heritage, culture, accommodations, activities, and visitor information within a single-page interface.

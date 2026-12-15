@@ -1,0 +1,13 @@
+{
+  "display_name": "ui-judge-adf4f40efef4e0b2d94212c5",
+  "job_name": "batches/jhnlvusu5baea4utoqqpt92335eeev317lhp",
+  "input_file": "files/7kyf8jem87zr",
+  "request_keys": [
+    "c8493347e383407d1d81ea61fcf1f93855b28789c8e00528f97df53a68d0451a_run_3"
+  ],
+  "submitted_at": "2026-11-20T17:27:56",
+  "submitted_epoch": 1795166876.4746554,
+  "submission_status": "accepted",
+  "output_file": "files/batch-jhnlvusu5baea4utoqqpt92335eeev317lhp",
+  "completed_epoch": 1795167160.9430063
+}

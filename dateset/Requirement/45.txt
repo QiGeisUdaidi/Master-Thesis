@@ -1,0 +1,35 @@
+I want to build a Mojarto online art marketplace website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for discovering and browsing original art, prints, and artworks from multiple categories.
+
+The Homepage has a main navigation menu at the top with the MOJARTO logo, category labels for Painting, Printmaking, Digital Art, Drawing, Prints, Sculpture, Photography, and More. The right side of the navigation includes Login, SignUp, and a search icon.
+
+The Homepage should introduce Mojarto as an online art marketplace through a visually rich layout featuring artwork thumbnails, artwork titles, artist names, mediums, dimensions, and prices in ₹ (Indian Rupees).
+
+The Homepage should clearly present:
+
+• An “Explore by Category” section featuring Springrain, Folk Art, Painting, and Sculpture.
+
+• A “Curated Collections” section showcasing selected artworks in a gallery layout with artwork imagery and details.
+
+• An “Art by Price” section presenting price ranges from under ₹30 through ₹1,500 and above.
+
+• An “Everything You Need to See” section showcasing various artworks with their titles, artist information, medium, dimensions, and pricing.
+
+• A visual overview of Mojarto’s art categories, including Digital Art, Drawing, Painting, Photography, Printmaking, and Sculpture / 3D.
+
+The Homepage should include a footer with organized sections for:
+
+• “For Collectors,” including Collector's FAQ and Resell Works.
+
+• “For Sellers,” including Sell Your Art and Seller's FAQ.
+
+• “Art Category,” including Digital Art, Drawing, Painting, Photography, Printmaking, and Sculpture / 3D.
+
+• “Artists,” featuring M F Husain, S H Raza, Jatin Das, Thota Vaikuntam, Laxma Goud, and K C Subramaniyan.
+
+• “About,” including The Team, Testimonials, Work With Us, Contact Us, Privacy Policy, and Terms & Conditions.
+
+The footer should also include Google Play and App Store download buttons, a newsletter signup area, and social media icons.
+
+The Homepage serves as the central overview of Mojarto and presents art discovery, curated collections, category browsing, price-based exploration, and marketplace information within a single-page interface.

@@ -1,0 +1,2 @@
+{% extends "base.html" %}
+{% block content %}<section class="completion"><div class="success-mark">✓</div><h1>All sessions completed</h1><p>Thank you for your participation. Your responses are saved and permanently locked.</p><div class="locked-list">{% for n in range(1,4) %}<div><span>Session {{ n }}</span><strong>15 / 15 · Locked</strong></div>{% endfor %}</div></section>{% endblock %}

@@ -1,0 +1,45 @@
+I want to build an Anomali cybersecurity platform website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for presenting Anomali’s Agentic SOC Platform, threat intelligence capabilities, security data infrastructure, AI-powered automation, use cases, resources, and company information.
+
+The Homepage has a main navigation menu at the top with the sections PRODUCTS, USE CASES, MARKETPLACE, RESOURCES, COMPANY, and PARTNERS.
+
+The Homepage should introduce the Anomali Agentic SOC Platform and explain how it centralizes security telemetry, threat intelligence, and AI automation to support modern security operations.
+
+The Homepage should clearly present:
+
+• A large hero section introducing the Agentic SOC Platform and emphasizing centralized security telemetry, threat intelligence, and AI-powered automation.
+
+• A prominent "Schedule a Demo" style call-to-action button.
+
+• Three core platform layers displayed with visual diagrams: Unified Security Data Lake, ThreatStream Next-Gen, and Agentic AI.
+
+• A Unified Security Data Lake section highlighting always-on security data, unified operational visibility, investigation-ready data at scale, telemetry access, security-native normalization, and threat intelligence enrichment.
+
+• A ThreatStream Next-Gen section presenting curated threat intelligence, operational enrichment, threat context, intelligence aggregation, correlation, campaign analysis, and intelligence-driven investigation.
+
+• An Agentic AI section explaining AI-guided security decisions, human-guided automation, AI-assisted reasoning, detection, investigation, and response workflows.
+
+• A platform workflow section showing the major stages SECURITY, INVESTIGATION, REMEDIATION, and INTELLIGENCE.
+
+• Key security use cases such as threat-informed detection, threat hunting, threat analysis, faster investigations, real-time threat detection, operational intelligence sharing, compliance, and forensics.
+
+• Performance metrics and platform statistics that communicate security efficiency, investigation speed, automation, and operational impact.
+
+• Customer testimonials and proof points demonstrating the value of the Anomali platform.
+
+• Video demonstration content showcasing cybersecurity workflows and platform capabilities.
+
+• A resources section presenting guides, white papers, datasheets, eBooks, solution briefs, videos, webinars, and other cybersecurity content in a card-based layout.
+
+• Product and capability information covering the Anomali Agentic SOC Platform, Anomali Unified Security Data Lake, Anomali ThreatStream Next-Gen, and Anomali Agentic AI.
+
+• Information about Anomali customers, partners, leadership, careers, and company resources.
+
+• A comprehensive footer organized into multiple columns for products, capabilities, partners, company information, resources, and contact details.
+
+• A prominent "Talk to Sales" call-to-action in the footer area.
+
+• Consistent Anomali branding with a modern, enterprise-focused, cybersecurity-oriented, AI-driven visual style using strong technical imagery and platform diagrams.
+
+The Homepage serves as the central overview of Anomali and presents its Agentic SOC Platform, security data layer, threat intelligence, AI capabilities, use cases, resources, and company information within a single-page interface.

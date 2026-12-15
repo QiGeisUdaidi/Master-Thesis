@@ -1,0 +1,21 @@
+I want to build a 6abc Philadelphia news website.
+
+When someone opens the site, they arrive at the homepage, which serves as the main page for presenting local news, breaking stories, weather, traffic, sports, and video content.
+
+The homepage has a navigation menu at the top that organizes the major news sections of the website.
+
+The homepage should introduce the 6abc Action News platform and present the most important and recent news content in a clear local-news layout.
+
+The homepage should clearly present:
+
+• Breaking news headlines, highlighting important and recent stories.
+
+• Featured news stories with prominent images, headlines, and supporting information.
+
+• Featured video stories with video thumbnails and titles.
+
+• A main navigation bar containing 24/7 Live, Philadelphia, Pennsylvania, New Jersey, Delaware, Weather, Traffic, and Sports.
+
+• The 6abc Action News branding and logo prominently displayed in the header.
+
+The homepage serves as the central news overview of the platform and provides a consistent structure for presenting different categories of local news and media content.

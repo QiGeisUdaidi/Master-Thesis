@@ -1,0 +1,29 @@
+I want to build a Microsoft Dynamics 365 Community website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central entry point for discovering community forums, asking questions, and finding Dynamics 365 resources.
+
+The Homepage has a main navigation menu at the top with “Get involved”, “Get answers”, “Discover events”, “Learn Dynamics 365”, and “More”. It also includes a global search field and a prominent “Post a question” button.
+
+The Homepage should feature a hero banner with the tagline:
+
+“Get answers. Solve problems. Work smarter”
+
+The hero area should include a prominent “Explore forums” call-to-action.
+
+The Homepage should clearly present discussion forum categories organized by product area:
+
+• Customer experience | Sales, Customer Insights, CRM
+
+• Service
+
+• Supply chain | Supply Chain Management, Commerce
+
+• Finance
+
+• Small and medium business | Business Central, NAV, RMS
+
+Each forum category should be presented as a clear visual card or section, with supporting product labels such as Dynamics 365 Sales, Customer Insights, Microsoft Dynamics CRM, Dynamics 365 Supply Chain Management, Dynamics 365 Commerce, Dynamics 365 Business Central, Microsoft Dynamics NAV, and Microsoft Dynamics RMS.
+
+The Homepage should provide a concise overview of the community’s discussion areas, including topics related to customer experience, service, supply chain, finance, and small and medium business solutions.
+
+The Homepage serves as the central overview of the Microsoft Dynamics 365 Community and presents its primary navigation, search access, question-posting entry point, hero messaging, and forum categories within a single-page interface.

@@ -1,0 +1,23 @@
+I want to build a Dental News website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of Dental News Pakistan and presents recent dental news, featured content, and key site categories in a single-page interface.
+
+The Homepage has a main navigation menu at the top with HOME, LATEST, NATIONAL, INTERNATIONAL, BLOGS, INTERVIEWS, DENTAL SURVEY, EVENTS, E-PAPER, and DN TV. The top-right area includes social media icons for Facebook, Twitter, LinkedIn, Instagram, and YouTube.
+
+The Homepage should introduce the latest dental news through article cards containing images, headlines, and brief excerpts. Content should include an overview of:
+
+• Recent dental news from Pakistan and around the world
+
+• Dental developments, conferences, regulations, and innovations
+
+• Professional commentary and user-submitted dental blog topics
+
+• Interviews with dental professionals and experts
+
+• Dental innovations, oral health awareness, and professional achievements
+
+The Homepage should clearly present organized content sections or category highlights for LATEST, NATIONAL, INTERNATIONAL, BLOGS, INTERVIEWS, DENTAL SURVEY, EVENTS, E-PAPER, and DN TV, using visible headings, images, headlines, and brief descriptions where appropriate.
+
+The Homepage should include a footer with visible links labeled CAREERS, CONTACT US, ABOUT US, and PRIVACY POLICY, along with a newsletter subscription form.
+
+The Homepage serves as the central overview of Dental News Pakistan and presents recent articles, dental topics, category highlights, social media links, and newsletter content within a single-page interface.

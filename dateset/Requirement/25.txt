@@ -1,0 +1,37 @@
+I want to build a Copenhagen Marathon website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of the Copenhagen Marathon event and its key participant resources.
+
+The Homepage has a main navigation menu at the top with the labels Elite, Løbet (The Race), Træning (Training), København (Copenhagen), and FAQ. A secondary navigation area includes Presse (Press), Velgørenhed (Charity), Arkiv (Archive), Om os (About Us), and Log ind (Login). A prominent yellow “Tilmeld” (Register) button is also visible in the header.
+
+The hero section should prominently display:
+
+• Copenhagen Marathon
+
+• May 10, 2026 at 9:30 AM
+
+• A live countdown timer
+
+• A clear “Sold out” event status
+
+The Homepage should provide a concise overview of the event and its main resources through visually distinct sections or cards, including:
+
+• Elite information, introducing Elite A for the absolute fastest runners and Elite B with specific qualification requirements.
+
+• Løbet (The Race), highlighting the flat course through central Copenhagen, the interactive course map at map.copenhagenmarathon.dk, hydration stations, entertainment zones, and available HIGH5 Energy Drink Citrus and HIGH5 Energy Gel Aqua products.
+
+• Race day information, including the event schedule beginning at 7:30 AM, the 9:30 AM marathon start, arrival guidance such as “Transport på Race Day,” “Bem gået før!,” and “Find din startgruppe,” plus information about the Runners Area and race-day guides.
+
+• Træning (Training), featuring group training sessions with Sparta on Sundays at 9:00 AM, access to running libraries in the city, a free marathon training plan, training tips, and a newsletter area with a visible “Tilmeld” button.
+
+• Volunteer opportunities, including “På Expoet,” “På ruten,” and “I mål - og målområdet,” along with the minimum age of 15, sports club compensation information, volunteer t-shirts and crew jackets, and the contact email frivillig@spartakob.dk.
+
+• København (Copenhagen), presenting Copenhagen as part of the marathon experience and referencing the “Oplev København - nemt og billigt” content.
+
+• FAQ topics covering Registration, Participant Profile, Transfer/Resale, and The Race.
+
+• Press and organization information, including media inquiries, press accreditation, press releases, Sparta Atletik & Løb, and the marathon’s history since 1980.
+
+The Homepage should use clear calls to action and supporting labels such as “Læs mere,” “Tilmeld,” “Søg her,” and “Send til en eliteløber/coach” as visible interface elements without describing their behavior.
+
+The Homepage serves as the central overview of Copenhagen Marathon and presents the race schedule, event status, course information, training resources, volunteering, Copenhagen content, and organizational information within a single-page interface.

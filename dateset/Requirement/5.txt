@@ -1,0 +1,41 @@
+I want to build an abat AG corporate website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for presenting abat AG’s consulting expertise, digital solutions, industry knowledge, customer references, career opportunities, and corporate information.
+
+The Homepage has a main navigation bar at the top with the sections Kunden, Unser Wissen, Deine Karriere, and Über uns, along with a secondary navigation structure presenting the company’s six main business divisions.
+
+The Homepage should introduce abat AG and clearly communicate its major business areas, professional expertise, recent content, and customer relationships.
+
+The Homepage should clearly present:
+
+• abat consult, representing SAP consulting services.
+
+• abat manufacture, presenting smart manufacturing solutions.
+
+• abat plm, focusing on product lifecycle management.
+
+• abat protect, presenting information security services.
+
+• abat sustain, focusing on sustainability services and solutions.
+
+• abat transform, presenting digital transformation services.
+
+• A prominent section showcasing recent company content such as blog posts, webinars, whitepapers, downloadable materials, and other knowledge resources.
+
+• Featured content cards with images, titles, and short descriptions to highlight current topics and professional insights.
+
+• Customer references and major client logos, including companies such as Mercedes-Benz, BMW, and Airbus.
+
+• Information about abat AG’s expertise across industries and its work with major enterprise customers.
+
+• Career information presenting opportunities for experienced professionals, graduates, students, and apprentices.
+
+• Company culture and employee-related content, including flexible work arrangements, professional development, networking opportunities, and team activities.
+
+• Information about employee development programs such as new@abat and the abat-Akademie.
+
+• Corporate information introducing abat AG, its services, expertise, and organizational identity.
+
+• Consistent abat AG branding with a professional technology and consulting-oriented visual style.
+
+The Homepage serves as the central overview of abat AG and presents its six business divisions, knowledge resources, customer relationships, career opportunities, and corporate information within a single-page interface.

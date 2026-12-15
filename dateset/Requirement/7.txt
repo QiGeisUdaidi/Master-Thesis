@@ -1,0 +1,39 @@
+I want to build a GitLab website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for presenting GitLab’s AI-powered DevSecOps platform, software development capabilities, pricing information, customer success stories, and company information.
+
+The Homepage has a primary navigation menu at the top with the main sections Platform, Product, Pricing, Resources, and Company.
+
+The Homepage should introduce GitLab and clearly communicate its role as an AI-powered software development and DevSecOps platform.
+
+The Homepage should clearly present:
+
+• A large hero section with the headline "Build software with native AI at every step".
+
+• Prominent call-to-action buttons including "Get started" and "Contact sales".
+
+• An overview of GitLab’s AI-powered DevSecOps platform and its major software development capabilities.
+
+• Key capability areas such as Planning, Source Code Management, Continuous Integration, Security, and other DevSecOps functions.
+
+• Three major platform themes covering Development with AI, Security integration, and Operations automation.
+
+• Information about GitLab Duo and its AI capabilities, including Development Assistance, Security Enhancements, Collaboration Tools, and Troubleshooting features.
+
+• Pricing information highlighting major GitLab plans, including Free at $0, Premium at $29 per user per month, Ultimate with custom pricing, and Dedicated for enterprise customers.
+
+• Information about AI add-on pricing starting at $19 per user per month.
+
+• A customer success section featuring companies from Enterprise, Mid-market, and Small Business segments.
+
+• Customer stories organized across industries such as Technology, Financial Services, and Public Sector.
+
+• Featured customer metrics and testimonials, including examples such as a "400% increase in code checks" and "12x faster deployment time".
+
+• Company information introducing GitLab’s mission, values, history, and global workforce.
+
+• Key company statistics such as more than 2,500 team members across 65+ countries.
+
+• Consistent GitLab branding with a modern, professional, developer-focused, and AI-oriented visual style.
+
+The Homepage serves as the central overview of GitLab and presents its DevSecOps platform, AI capabilities, pricing, customer success stories, and company information within a single-page interface.

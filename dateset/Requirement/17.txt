@@ -1,0 +1,31 @@
+I want to build a BrightHR website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for BrightHR’s HR software, payroll, employment law advice, compliance, and employee support services.
+
+The Homepage has a main navigation menu at the top with the labels Products, Resources, Who we serve, and Pricing. The header also includes prominent “Book a demo” and “Get a price online” buttons.
+
+The Homepage should introduce BrightHR with a prominent hero section featuring the headline “SLAY your HR Admin Beast.” The hero area should explain BrightHR’s three main offerings:
+
+• Software to streamline everyday HR tasks.
+
+• Documentation and resources to support compliance.
+
+• 24/7 advice from qualified HR experts.
+
+The Homepage should clearly present:
+
+• HR software for managing holiday, time tracking with the Blip app, payroll integration, absence, document storage, and shifts and rotas.
+
+• Payroll solutions that connect HR data with payroll processing, with support from qualified payroll experts, as well as a managed payroll service covering calculations and HMRC communications.
+
+• Employment law advice with unlimited access to qualified HR experts and an HR document library containing templates, contracts, handbooks, and factsheets.
+
+• Health and safety support and employee wellbeing services.
+
+• BrightHR’s related offerings, including E-Learning, Health and Safety Helpline, Expense tracker, and Clocking in.
+
+• Clear calls to action for “Book a demo” and “Get a price online.”
+
+The Homepage should use a clean, professional layout with prominent product and service overview sections, concise supporting copy, card-based content areas, and clear visual hierarchy. Navigation labels and product names may be displayed as menu items, cards, or footer links without describing any navigation behavior.
+
+The Homepage serves as the central overview of BrightHR and presents its HR software, payroll, employment law advice, compliance resources, health and safety support, and employee wellbeing offerings within a single-page interface.

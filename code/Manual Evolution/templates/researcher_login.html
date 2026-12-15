@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Researcher Login · Human Evaluation{% endblock %}
+{% block content %}
+<section class="admin-login">
+  <div>
+    <h1>Researcher access</h1>
+    <p class="muted">This protected workspace is separate from evaluator accounts and PINs.</p>
+    <form method="post" class="form-grid compact">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <label>Researcher Username<input name="username" required autocomplete="username"></label>
+      <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+      <button class="primary wide" type="submit">Open researcher workspace</button>
+    </form>
+  </div>
+</section>
+{% endblock %}

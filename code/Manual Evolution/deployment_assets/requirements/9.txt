@@ -1,0 +1,41 @@
+I want to build an Adventure Motors powersports dealership website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for presenting powersports vehicles, product categories, inventory, promotions, service information, and dealership resources.
+
+The Homepage has a main navigation menu at the top with the sections CATALOG, NEW INVENTORY, PRE-OWNED, PROMOTIONS, SERVICE & PARTS, and CONTACT US.
+
+The Homepage should introduce Adventure Motors and highlight its major powersports products, vehicle categories, inventory options, promotions, and dealership services.
+
+The Homepage should clearly present:
+
+• A large hero section featuring a prominent powersports vehicle image.
+
+• A banner with the headline "EXPLORE OUR PRODUCT CATALOG NOW!".
+
+• Nine product category tiles representing motorcycles, 3-wheel motorcycles, ATVs, side-by-sides, snowmobiles, watercraft, boats, pontoons, and outboard motors.
+
+• Featured brand and product content representing major powersports manufacturers such as Can-Am, Sea-Doo, and Ski-Doo.
+
+• A NEW PRODUCTS section showcasing new powersports vehicles with product imagery and a prominent "Learn More" button.
+
+• A PRE-OWNED INVENTORY section presenting available used vehicles with product images and a prominent "Learn More" button.
+
+• A PROMOTIONS section highlighting current dealership offers, seasonal promotions, and featured deals with a "Learn More" button.
+
+• Featured inventory cards showing vehicle images, model year, manufacturer, model name, price, condition, mileage, stock information, and dealership location.
+
+• Information about popular vehicle lineups including ATVs, side-by-sides, 3-wheel vehicles, personal watercraft, and snowmobiles.
+
+• Service and parts information for powersports maintenance, repairs, parts, and accessories.
+
+• Financing information for customers interested in purchasing new or pre-owned vehicles.
+
+• Contact information and dealership resources for customers looking for sales, service, parts, or financing assistance.
+
+• Footer content organized into sections such as NEW PRODUCTS, USED PRODUCTS, SERVICE, and ABOUT US.
+
+• Additional dealership resources including financing, careers, blog content, team information, events, and privacy information.
+
+• Consistent Adventure Motors branding with a bold, energetic, outdoor-oriented, and motorsports-focused visual style.
+
+The Homepage serves as the central overview of Adventure Motors and presents its powersports products, vehicle categories, inventory, promotions, service, parts, financing, and dealership information within a single-page interface.

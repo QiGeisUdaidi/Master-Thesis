@@ -1,0 +1,44 @@
+I want to build an Elections BC website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for information about provincial and local elections, candidates and parties, events and services, and election-related resources.
+
+The Homepage has a main navigation menu at the top with:
+
+- Provincial Elections
+- Candidates & Parties
+- Local Elections
+- Events & Services
+- Resources
+
+The header prominently features a “Register to Vote” call-to-action button.
+
+The Homepage should introduce Elections BC content through a featured layout with one large banner and three smaller content cards.
+
+The Homepage should clearly present:
+
+- A large featured banner titled “2024 Provincial Election Report” with a “Learn more” button.
+- A content card titled “2026 General Local Elections” with a “Learn more” button.
+- A content card titled “2024 B.C. Election Financing Reports” with a “Learn more” button.
+- A content card titled “Contribution Limits” with a “Learn more” button.
+
+The Homepage may include an overview of voter registration information, including the phone number 1-800-661-8683, registration options such as online, mail/fax/email, and in-person service, and the eligibility note that 16- and 17-year-olds can register as future voters and will be automatically added to the Provincial Voters List when they turn 18.
+
+The Homepage should provide a concise overview of election information and resources, including:
+
+- Provincial election reports and statistics.
+- General local election information, including the October 17, 2026 election date.
+- Forms and guides.
+- Maps and geography products.
+- Voting results and data from past electoral events.
+- Voters lists.
+- Reports of the Chief Electoral Officer.
+- Legislation.
+
+The footer should include visible links for Accessibility, Sitemap, Privacy, and Social Media Policy, along with Elections BC contact information:
+
+- Toll-Free: 1-800-661-8683
+- TTY: 1-888-456-5448
+- Toll-Free Fax: 1-866-466-0665
+- Email: electionsbc@elections.bc.ca
+
+The Homepage serves as the central overview of Elections BC and presents navigation, voter registration access, featured election content, key resources, and contact information within a single-page interface.

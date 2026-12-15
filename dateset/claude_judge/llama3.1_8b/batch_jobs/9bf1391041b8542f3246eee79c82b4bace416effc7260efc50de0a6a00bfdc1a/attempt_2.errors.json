@@ -1,0 +1,4 @@
+{
+  "f8955029e5bfc1f68a9b1e8e8aa06a9b7b9ecbfe7ce53404b977de21b0ac9fb2": "Wrong factor inventory for visual_design: expected ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F4'], received ['D3_F1', 'D3_F2', 'D3_F1']",
+  "5fbab00d0534777c90e19b5f356c9b750cecf5e7157ca01086fd1fc54c5ef414": "Wrong factor inventory for function: expected ['D4_F1', 'D4_F2', 'D4_F3', 'D4_F4'], received ['D4_F1', 'D4_F2', 'D4_F2']"
+}

@@ -1,0 +1,9 @@
+{
+  "14a404bc37dbbc3b9d70a5155bbc82d7d4ec7e2ed10ddf4f7bd66afd558141d2": "Wrong factor inventory for usability: expected ['D5_F1', 'D5_F2', 'D5_F3', 'D5_F4'], received ['D5_F1', 'D5_F2', 'D5_F1']",
+  "55461a649a9cc1c28b64f2a464b65163bd9d2ee7485454172f3c86143b92a4a9": "Wrong factor inventory for usability: expected ['D5_F1', 'D5_F2', 'D5_F3', 'D5_F4'], received ['D5_F1', 'D5_F2', 'D5_F2']",
+  "d540c396b52234480a5bc242bd2bfe80e10e48f06c372f92d46cbab535d0725f": "Wrong factor inventory for visual_design: expected ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F4'], received ['D3_F1', 'D3_F2', 'D3_F1']",
+  "9f4fe79c31dfa90ad761a6f7070224a307af96a0bb10f70d43c6a53501edf273": "Wrong factor inventory for visual_design: expected ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F4'], received ['D3_F1', 'D3_F2', 'D3_F1', 'D3_F4']",
+  "df4a4b1770205e4cbd567e374417a8544a8df8050911945c49dc61f7b7dc9b3c": "Wrong factor inventory for usability: expected ['D5_F1', 'D5_F2', 'D5_F3', 'D5_F4'], received ['D5_F1', 'D5_F2', 'D5_F1', 'D5_F4']",
+  "9f7bea6e9a06bbc58e714f5837b7748bdf8a200b66f23d5f003c80015f3847fc": "Wrong factor inventory for requirement_coverage: expected ['D2_F1', 'D2_F2', 'D2_F3'], received ['D2_F1', 'D2_F1', 'D2_F3']",
+  "649eee51666f81a92f0a6f4aa20a1413867b64bbe25227746827ff17c6605e07": "Wrong factor inventory for usability: expected ['D5_F1', 'D5_F2', 'D5_F3', 'D5_F4'], received ['D5_F1', 'D5_F2', 'D5_F2', 'D5_F3', 'D5_F4']"
+}

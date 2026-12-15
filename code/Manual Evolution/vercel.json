@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "wsgi.py": {
+      "includeFiles": "{templates/**,static/**,rubrics/**,experiment_data/assignments.csv,experiment_data/experiment_config.json,experiment_data/selected_requirements.json,experiment_data/gui_mapping_deploy.csv,deployment_assets/**}",
+      "excludeFiles": "{tests/**,test_environment/**,backups/**,exports/**,qa_artifacts/**,scripts/**,design/**,.idea/**,experiment_data/gui_mapping.csv}"
+    }
+  }
+}

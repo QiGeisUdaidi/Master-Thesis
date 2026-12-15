@@ -1,0 +1,25 @@
+I want to build a City of Holyoke municipal website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central entry point for city government information, services, announcements, meetings, and community resources. The page prominently features the city motto: “A City that inspires, in constant growth, creating opportunities for all.”
+
+The Homepage has a main navigation menu at the top with the labels About, Departments, News, Calendar, Payments & Services, Contact, Comprehensive Plan, and Explore Holyoke.
+
+The Homepage also includes an action toolbar with clearly visible options for Emergency Alerts, Accessibility, Translation, and Search.
+
+The Homepage should introduce the City of Holyoke through a welcoming municipal layout and clearly present:
+
+• An Emergency Alerts section for important public safety announcements.
+
+• A Departmental Messages section for updates from city offices and departments.
+
+• A News section displaying recent city articles, announcements, and community information with titles, dates, and brief excerpts.
+
+• An Upcoming Meetings section highlighting upcoming City Council meetings, School Committee meetings, public hearings, committee meetings, and community events.
+
+• A “Your Government” section with quick links for Police, Fire Department, Finance, City Council, and Mayor’s Office.
+
+• A prominent overview of city services and government resources, including Departments, Payments & Services, Contact information, the Comprehensive Plan, and Explore Holyoke.
+
+• Footer social media links for Facebook, Twitter, and Instagram, along with accessibility and translation support.
+
+The Homepage serves as the central overview of the City of Holyoke and presents essential government information, current announcements, upcoming events, public resources, and key department links within a single-page interface.

@@ -1,0 +1,35 @@
+I want to build an HPE Community website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of HPE Community discussions, expert knowledge, articles, blogs, and community resources.
+
+The Homepage has a top navigation bar with the HPE Community identity, a global search bar labeled “Search for Community Discussions and Knowledge,” and navigation labels for:
+
+- GreenLake
+- Products and Solutions
+- Services
+- Company
+- Support
+
+A breadcrumb navigation area is also visible with the labels “Forums,” “Blogs,” “Information,” and “Community Language.”
+
+The Homepage should begin with a featured-content carousel highlighting “HPE Tech Tips Videos” and storage-related articles.
+
+Below the featured carousel, display a prominent call-to-action banner with the message “Join the conversation with experts and colleagues” and a “Register With HPE Community” button.
+
+The main content area should feature a “Community Discussions” section with a visible filter control labeled “New Responses.” Display recent discussion topics with their titles, view counts, reply counts, and indicators for topics with accepted solutions.
+
+The Homepage should clearly present:
+
+- A “Getting Started” section with quick tips for using the community.
+- A “Latest Solved Topics” section featuring recently resolved discussions.
+- A “What’s New” section for community updates.
+- A “Featured Blogger of the Month” section.
+- A “Featured Solution Author of the Month” section.
+- A “Top Kudoed Authors Last 30 Days” leaderboard.
+- A “Top Solution Authors Last 30 Days” leaderboard.
+
+The Homepage should include an overview of major HPE Community content areas, including HPE GreenLake, Products and Solutions, Services, Forums, Blogs, AI Unlocked, and storage-related discussions. Preserve the “AI Unlocked” label and present it as a featured blog or community content highlight alongside topics such as HPE GreenLake, storage, artificial intelligence, solutions, and expert resources.
+
+The visual design should use a professional HPE Community layout with a wide content area, a primary discussions column, supporting sidebar sections, clear section headings, article and discussion cards, engagement metrics, author information, solution indicators, and consistent HPE branding.
+
+The Homepage serves as the central overview of HPE Community and presents featured content, discussions, solved topics, community updates, expert resources, and member recognition within a single-page interface.

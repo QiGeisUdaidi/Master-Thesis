@@ -1,0 +1,31 @@
+I want to build a 401 TruckSource website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main page for presenting the company’s truck inventory, service capabilities, parts department, body shop services, rental options, and contact information.
+
+The Homepage has a navigation menu at the top with the main sections TRUCKS, SERVICE, PARTS, BODY SHOP, and CONTACT.
+
+The Homepage should introduce 401 TruckSource and provide an overview of its major products and services.
+
+The Homepage should clearly present:
+
+• New Mack trucks, with featured truck images and promotional content.
+
+• New Volvo trucks, with featured truck images and promotional content.
+
+• Used truck inventory from different manufacturers.
+
+• Call-to-action buttons including "BROWSE ALL NEW TRUCKS" and "BROWSE ALL USED TRUCKS".
+
+• A service section highlighting truck maintenance and repair capabilities, with a prominent "SCHEDULE SERVICE" button.
+
+• A rentals and leases section with a "SET UP RENTAL ACCOUNT" button.
+
+• Information about truck parts and major parts services.
+
+• Information about body shop and collision repair services.
+
+• Company contact information, including office locations, phone numbers, addresses, and operating hours.
+
+• The 401 TruckSource logo and consistent company branding in the header.
+
+The Homepage serves as the central overview of 401 TruckSource and presents its truck inventory, service, parts, body shop, rental, and contact information within a single-page interface.

@@ -1,0 +1,29 @@
+I want to build a Blackbelt AC & Electrical website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for the company’s AC, heating, cooling, and electrical services in San Antonio, Boerne, and surrounding Texas areas.
+
+The Homepage has a main navigation menu at the top with HOME, ABOUT US, SERVICES, REVIEWS, BLOG, and CONTACT US. The header also includes prominent “Call & Sms” and “Contact Us” buttons.
+
+The Homepage should introduce the company with a hero section displaying the headline:
+
+“Your Trusted Experts For AC And Electrical Services”
+
+The hero section should include a visible “Call & Sms” button and a “Contact Us” button.
+
+The Homepage should clearly present:
+
+• A service showcase beginning with a “Furnace Repair” card.
+
+• Heating and Cooling Services, including AC Services, AC Replacement And Installation, AC Repair, Furnace Replacement And Installation, Furnace Repair, and Heat Pump Repair.
+
+• Electrical Services, including Electrical Repair, Electrical Installation, Electrical Panels, Generator, and EV Charger.
+
+• The company’s main selling points, including licensed technicians and transparent pricing.
+
+• Service coverage across San Antonio, Boerne, and surrounding areas in Texas.
+
+• Contact information prominently displayed, including the phone number 210-749-3242 and email address blackbeltco@gmail.com.
+
+• Consistent “Call & Sms” and “Contact Us” call-to-action buttons throughout the Homepage.
+
+The Homepage serves as the central overview of Blackbelt AC & Electrical and presents its services, service areas, trust points, and contact information within a single-page interface.

@@ -1,0 +1,37 @@
+I want to build a National Gallery of Art website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for discovering featured artwork, current exhibitions, events, and essential visitor information.
+
+The Homepage has a main navigation bar at the top with the National Gallery of Art logo and menu labels for Visit, Exhibitions & Events, and Art & Artists.
+
+The Homepage should feature a prominent hero image highlighting featured artwork or current exhibitions, with clear supporting text such as an exhibition title, description, or date range.
+
+The Homepage should clearly present:
+
+• A featured exhibitions and events area with cards for “Now on view,” “Upcoming,” and “Special installations,” including images, titles, descriptions, and date ranges.
+
+• An artwork discovery area introducing “A few of our favorites,” with a grid of artwork thumbnails and artist or artwork titles.
+
+• An “Explore by period and movement” area with category cards.
+
+• An “Explore by topic” area with thematic cards.
+
+• An “Explore by medium” area with medium-based cards.
+
+• A visit overview featuring admission information noting that admission is always free, hours information, and a “Getting here” section with directions and parking details.
+
+• A buildings overview featuring the West Building, Main Building, and East Building, with images and descriptions.
+
+• Visitor information covering tours, accessibility, dining options with kids, a “What to see” area for featured attractions, “While you’re here” food and drink options, and shops.
+
+The Homepage should include a footer with organized sections:
+
+• About: About Us, Press, and Contact Us.
+
+• Visit: Plan Your Visit, Calendar, Today’s Tours, Accessibility, and Exhibitions.
+
+• Research: Free Images for Download, Artwork Search, The Center, Conservation, Library, Archives, Past Exhibitions, and Publications.
+
+• Get Involved: Donate, Membership, and Opportunities.
+
+The Homepage serves as the central overview of the National Gallery of Art and presents artwork discovery, exhibitions, events, and visit planning within a single-page interface.

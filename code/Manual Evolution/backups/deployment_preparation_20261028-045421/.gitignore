@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+human_evaluation.db
+experiment_data/
+exports/*.csv
+qa_artifacts/

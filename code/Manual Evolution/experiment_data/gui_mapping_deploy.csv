@@ -1,0 +1,151 @@
+﻿gui_id,requirement_id,model_name,model_folder,screenshot_file,requirement_path,screenshot_path
+GUI_001,2,Qwen2.5-Coder 3B,qwen2.5-coder_3b,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_001.png
+GUI_002,2,Qwen2.5-Coder 7B,qwen2.5-coder_7b,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_002.png
+GUI_003,2,Qwen2.5-Coder 14B,qwen2.5-coder_14b,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_003.png
+GUI_004,2,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_004.png
+GUI_005,2,ChatGPT-5.6,gpt-5.6,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_005.png
+GUI_006,2,Llama3.2 3B,llama3.2_3b,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_006.png
+GUI_007,2,Llama3.1 8B,llama3.1_8b,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_007.png
+GUI_008,2,Gemma3 4B,gemma3_4b,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_008.png
+GUI_009,2,Gemma3 12B,gemma3_12b,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_009.png
+GUI_010,2,Gemma4 31B IT,gemma-4-31b-it,2.png,deployment_assets/requirements/2.txt,deployment_assets/screenshots/GUI_010.png
+GUI_011,3,Qwen2.5-Coder 3B,qwen2.5-coder_3b,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_011.png
+GUI_012,3,Qwen2.5-Coder 7B,qwen2.5-coder_7b,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_012.png
+GUI_013,3,Qwen2.5-Coder 14B,qwen2.5-coder_14b,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_013.png
+GUI_014,3,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_014.png
+GUI_015,3,ChatGPT-5.6,gpt-5.6,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_015.png
+GUI_016,3,Llama3.2 3B,llama3.2_3b,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_016.png
+GUI_017,3,Llama3.1 8B,llama3.1_8b,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_017.png
+GUI_018,3,Gemma3 4B,gemma3_4b,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_018.png
+GUI_019,3,Gemma3 12B,gemma3_12b,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_019.png
+GUI_020,3,Gemma4 31B IT,gemma-4-31b-it,3.png,deployment_assets/requirements/3.txt,deployment_assets/screenshots/GUI_020.png
+GUI_021,6,Qwen2.5-Coder 3B,qwen2.5-coder_3b,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_021.png
+GUI_022,6,Qwen2.5-Coder 7B,qwen2.5-coder_7b,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_022.png
+GUI_023,6,Qwen2.5-Coder 14B,qwen2.5-coder_14b,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_023.png
+GUI_024,6,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_024.png
+GUI_025,6,ChatGPT-5.6,gpt-5.6,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_025.png
+GUI_026,6,Llama3.2 3B,llama3.2_3b,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_026.png
+GUI_027,6,Llama3.1 8B,llama3.1_8b,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_027.png
+GUI_028,6,Gemma3 4B,gemma3_4b,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_028.png
+GUI_029,6,Gemma3 12B,gemma3_12b,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_029.png
+GUI_030,6,Gemma4 31B IT,gemma-4-31b-it,6.png,deployment_assets/requirements/6.txt,deployment_assets/screenshots/GUI_030.png
+GUI_031,7,Qwen2.5-Coder 3B,qwen2.5-coder_3b,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_031.png
+GUI_032,7,Qwen2.5-Coder 7B,qwen2.5-coder_7b,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_032.png
+GUI_033,7,Qwen2.5-Coder 14B,qwen2.5-coder_14b,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_033.png
+GUI_034,7,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_034.png
+GUI_035,7,ChatGPT-5.6,gpt-5.6,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_035.png
+GUI_036,7,Llama3.2 3B,llama3.2_3b,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_036.png
+GUI_037,7,Llama3.1 8B,llama3.1_8b,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_037.png
+GUI_038,7,Gemma3 4B,gemma3_4b,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_038.png
+GUI_039,7,Gemma3 12B,gemma3_12b,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_039.png
+GUI_040,7,Gemma4 31B IT,gemma-4-31b-it,7.png,deployment_assets/requirements/7.txt,deployment_assets/screenshots/GUI_040.png
+GUI_041,8,Qwen2.5-Coder 3B,qwen2.5-coder_3b,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_041.png
+GUI_042,8,Qwen2.5-Coder 7B,qwen2.5-coder_7b,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_042.png
+GUI_043,8,Qwen2.5-Coder 14B,qwen2.5-coder_14b,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_043.png
+GUI_044,8,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_044.png
+GUI_045,8,ChatGPT-5.6,gpt-5.6,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_045.png
+GUI_046,8,Llama3.2 3B,llama3.2_3b,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_046.png
+GUI_047,8,Llama3.1 8B,llama3.1_8b,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_047.png
+GUI_048,8,Gemma3 4B,gemma3_4b,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_048.png
+GUI_049,8,Gemma3 12B,gemma3_12b,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_049.png
+GUI_050,8,Gemma4 31B IT,gemma-4-31b-it,8.png,deployment_assets/requirements/8.txt,deployment_assets/screenshots/GUI_050.png
+GUI_051,9,Qwen2.5-Coder 3B,qwen2.5-coder_3b,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_051.png
+GUI_052,9,Qwen2.5-Coder 7B,qwen2.5-coder_7b,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_052.png
+GUI_053,9,Qwen2.5-Coder 14B,qwen2.5-coder_14b,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_053.png
+GUI_054,9,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_054.png
+GUI_055,9,ChatGPT-5.6,gpt-5.6,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_055.png
+GUI_056,9,Llama3.2 3B,llama3.2_3b,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_056.png
+GUI_057,9,Llama3.1 8B,llama3.1_8b,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_057.png
+GUI_058,9,Gemma3 4B,gemma3_4b,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_058.png
+GUI_059,9,Gemma3 12B,gemma3_12b,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_059.png
+GUI_060,9,Gemma4 31B IT,gemma-4-31b-it,9.png,deployment_assets/requirements/9.txt,deployment_assets/screenshots/GUI_060.png
+GUI_061,15,Qwen2.5-Coder 3B,qwen2.5-coder_3b,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_061.png
+GUI_062,15,Qwen2.5-Coder 7B,qwen2.5-coder_7b,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_062.png
+GUI_063,15,Qwen2.5-Coder 14B,qwen2.5-coder_14b,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_063.png
+GUI_064,15,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_064.png
+GUI_065,15,ChatGPT-5.6,gpt-5.6,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_065.png
+GUI_066,15,Llama3.2 3B,llama3.2_3b,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_066.png
+GUI_067,15,Llama3.1 8B,llama3.1_8b,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_067.png
+GUI_068,15,Gemma3 4B,gemma3_4b,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_068.png
+GUI_069,15,Gemma3 12B,gemma3_12b,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_069.png
+GUI_070,15,Gemma4 31B IT,gemma-4-31b-it,15.png,deployment_assets/requirements/15.txt,deployment_assets/screenshots/GUI_070.png
+GUI_071,16,Qwen2.5-Coder 3B,qwen2.5-coder_3b,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_071.png
+GUI_072,16,Qwen2.5-Coder 7B,qwen2.5-coder_7b,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_072.png
+GUI_073,16,Qwen2.5-Coder 14B,qwen2.5-coder_14b,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_073.png
+GUI_074,16,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_074.png
+GUI_075,16,ChatGPT-5.6,gpt-5.6,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_075.png
+GUI_076,16,Llama3.2 3B,llama3.2_3b,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_076.png
+GUI_077,16,Llama3.1 8B,llama3.1_8b,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_077.png
+GUI_078,16,Gemma3 4B,gemma3_4b,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_078.png
+GUI_079,16,Gemma3 12B,gemma3_12b,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_079.png
+GUI_080,16,Gemma4 31B IT,gemma-4-31b-it,16.png,deployment_assets/requirements/16.txt,deployment_assets/screenshots/GUI_080.png
+GUI_081,18,Qwen2.5-Coder 3B,qwen2.5-coder_3b,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_081.png
+GUI_082,18,Qwen2.5-Coder 7B,qwen2.5-coder_7b,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_082.png
+GUI_083,18,Qwen2.5-Coder 14B,qwen2.5-coder_14b,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_083.png
+GUI_084,18,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_084.png
+GUI_085,18,ChatGPT-5.6,gpt-5.6,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_085.png
+GUI_086,18,Llama3.2 3B,llama3.2_3b,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_086.png
+GUI_087,18,Llama3.1 8B,llama3.1_8b,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_087.png
+GUI_088,18,Gemma3 4B,gemma3_4b,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_088.png
+GUI_089,18,Gemma3 12B,gemma3_12b,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_089.png
+GUI_090,18,Gemma4 31B IT,gemma-4-31b-it,18.png,deployment_assets/requirements/18.txt,deployment_assets/screenshots/GUI_090.png
+GUI_091,28,Qwen2.5-Coder 3B,qwen2.5-coder_3b,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_091.png
+GUI_092,28,Qwen2.5-Coder 7B,qwen2.5-coder_7b,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_092.png
+GUI_093,28,Qwen2.5-Coder 14B,qwen2.5-coder_14b,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_093.png
+GUI_094,28,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_094.png
+GUI_095,28,ChatGPT-5.6,gpt-5.6,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_095.png
+GUI_096,28,Llama3.2 3B,llama3.2_3b,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_096.png
+GUI_097,28,Llama3.1 8B,llama3.1_8b,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_097.png
+GUI_098,28,Gemma3 4B,gemma3_4b,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_098.png
+GUI_099,28,Gemma3 12B,gemma3_12b,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_099.png
+GUI_100,28,Gemma4 31B IT,gemma-4-31b-it,28.png,deployment_assets/requirements/28.txt,deployment_assets/screenshots/GUI_100.png
+GUI_101,35,Qwen2.5-Coder 3B,qwen2.5-coder_3b,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_101.png
+GUI_102,35,Qwen2.5-Coder 7B,qwen2.5-coder_7b,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_102.png
+GUI_103,35,Qwen2.5-Coder 14B,qwen2.5-coder_14b,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_103.png
+GUI_104,35,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_104.png
+GUI_105,35,ChatGPT-5.6,gpt-5.6,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_105.png
+GUI_106,35,Llama3.2 3B,llama3.2_3b,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_106.png
+GUI_107,35,Llama3.1 8B,llama3.1_8b,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_107.png
+GUI_108,35,Gemma3 4B,gemma3_4b,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_108.png
+GUI_109,35,Gemma3 12B,gemma3_12b,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_109.png
+GUI_110,35,Gemma4 31B IT,gemma-4-31b-it,35.png,deployment_assets/requirements/35.txt,deployment_assets/screenshots/GUI_110.png
+GUI_111,38,Qwen2.5-Coder 3B,qwen2.5-coder_3b,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_111.png
+GUI_112,38,Qwen2.5-Coder 7B,qwen2.5-coder_7b,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_112.png
+GUI_113,38,Qwen2.5-Coder 14B,qwen2.5-coder_14b,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_113.png
+GUI_114,38,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_114.png
+GUI_115,38,ChatGPT-5.6,gpt-5.6,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_115.png
+GUI_116,38,Llama3.2 3B,llama3.2_3b,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_116.png
+GUI_117,38,Llama3.1 8B,llama3.1_8b,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_117.png
+GUI_118,38,Gemma3 4B,gemma3_4b,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_118.png
+GUI_119,38,Gemma3 12B,gemma3_12b,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_119.png
+GUI_120,38,Gemma4 31B IT,gemma-4-31b-it,38.png,deployment_assets/requirements/38.txt,deployment_assets/screenshots/GUI_120.png
+GUI_121,41,Qwen2.5-Coder 3B,qwen2.5-coder_3b,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_121.png
+GUI_122,41,Qwen2.5-Coder 7B,qwen2.5-coder_7b,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_122.png
+GUI_123,41,Qwen2.5-Coder 14B,qwen2.5-coder_14b,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_123.png
+GUI_124,41,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_124.png
+GUI_125,41,ChatGPT-5.6,gpt-5.6,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_125.png
+GUI_126,41,Llama3.2 3B,llama3.2_3b,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_126.png
+GUI_127,41,Llama3.1 8B,llama3.1_8b,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_127.png
+GUI_128,41,Gemma3 4B,gemma3_4b,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_128.png
+GUI_129,41,Gemma3 12B,gemma3_12b,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_129.png
+GUI_130,41,Gemma4 31B IT,gemma-4-31b-it,41.png,deployment_assets/requirements/41.txt,deployment_assets/screenshots/GUI_130.png
+GUI_131,48,Qwen2.5-Coder 3B,qwen2.5-coder_3b,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_131.png
+GUI_132,48,Qwen2.5-Coder 7B,qwen2.5-coder_7b,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_132.png
+GUI_133,48,Qwen2.5-Coder 14B,qwen2.5-coder_14b,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_133.png
+GUI_134,48,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_134.png
+GUI_135,48,ChatGPT-5.6,gpt-5.6,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_135.png
+GUI_136,48,Llama3.2 3B,llama3.2_3b,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_136.png
+GUI_137,48,Llama3.1 8B,llama3.1_8b,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_137.png
+GUI_138,48,Gemma3 4B,gemma3_4b,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_138.png
+GUI_139,48,Gemma3 12B,gemma3_12b,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_139.png
+GUI_140,48,Gemma4 31B IT,gemma-4-31b-it,48.png,deployment_assets/requirements/48.txt,deployment_assets/screenshots/GUI_140.png
+GUI_141,50,Qwen2.5-Coder 3B,qwen2.5-coder_3b,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_141.png
+GUI_142,50,Qwen2.5-Coder 7B,qwen2.5-coder_7b,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_142.png
+GUI_143,50,Qwen2.5-Coder 14B,qwen2.5-coder_14b,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_143.png
+GUI_144,50,Qwen3 30B A3B Instruct 2507,qwen3-30b-a3b-instruct-2507,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_144.png
+GUI_145,50,ChatGPT-5.6,gpt-5.6,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_145.png
+GUI_146,50,Llama3.2 3B,llama3.2_3b,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_146.png
+GUI_147,50,Llama3.1 8B,llama3.1_8b,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_147.png
+GUI_148,50,Gemma3 4B,gemma3_4b,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_148.png
+GUI_149,50,Gemma3 12B,gemma3_12b,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_149.png
+GUI_150,50,Gemma4 31B IT,gemma-4-31b-it,50.png,deployment_assets/requirements/50.txt,deployment_assets/screenshots/GUI_150.png

@@ -1,0 +1,29 @@
+I want to build a MyImmiTracker website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central hub for tracking immigration and visa processing times, reviewing analytics, and discovering services for newcomers.
+
+The Homepage has a main navigation menu at the top with the IMMITRACKER logo on the left, links for “Immigration Timeline Trackers,” “Analytical Reports by Program,” “Visa Processing Analytics,” and “Immigration Services” in the center, and “Register” and “Login” on the right.
+
+The main hero area should include a login form for existing users and a showcase of recently updated immigration trackers for Canada and Australia. Each tracker should display the number of cases being tracked, an “Add a case” button, and an “Analytics” link.
+
+The Homepage should introduce three prominent feature cards:
+
+• “Immigration Timeline Trackers,” with country flags and information about analyzing visa and immigration processing times.
+
+• “Visa Processing Analytics,” presenting in-depth insights into immigration program trends.
+
+• “Immigration Services,” highlighting a marketplace of services for new immigrants.
+
+The Homepage should clearly present:
+
+• A recently updated tracker overview for Canada and Australia, including case counts, “Add a case” buttons, and “Analytics” links.
+
+• A “Most popular analytical reports” section with Australian and Canadian flags and reports including “Visa grants by period,” “Your place in the queue,” “Statuses by month of submission,” and “Passport Request (PPRs) Date Estimator.”
+
+• An “Offerings from our partner service providers” section featuring GCMS Notes from OrderGCMS for $18.0, Royal LLP Immigration Consultation services, Immigration Consultation services, ImmigrateFirst Account creation, and Writ of Mandamus consultation services. Each service card should show the provider name, service description, and relevant branding.
+
+• An ImmiHome banner explaining that newcomers can find housing in Canada, including options to rent a first apartment or purchase real estate as part of their post-arrival settlement needs.
+
+• A footer with links labeled “About,” “Contact,” “Employment Resources,” “Privacy Policy,” “Terms of Service,” “ImmiHome,” and “Blog,” along with copyright information.
+
+The Homepage serves as the central overview of MyImmiTracker and presents immigration timeline tracking, visa processing analytics, analytical reports, newcomer services, housing support, and account access within a single-page interface.

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="narrow prose">
+  <h1>Before you begin</h1>
+  <p>You will evaluate one anonymous GUI at a time. This is an absolute evaluation, not a comparison between models.</p>
+  <div class="instruction-list">
+    <div><strong>Three sessions</strong><span>Each session contains 15 different requirements.</span></div>
+    <div><strong>Twenty factors</strong><span>Rate each factor from 1–5, or use an allowed N/A / Cannot assess state with a reason.</span></div>
+    <div><strong>Automatic results</strong><span>The system calculates five dimension results and the overall score. Do not add a separate holistic score.</span></div>
+    <div><strong>Save and resume</strong><span>Every Next action saves immediately. You may revise the current session until it is completed.</span></div>
+    <div><strong>Permanent lock</strong><span>After Complete Session, ratings in that session cannot be changed.</span></div>
+  </div>
+  <a class="primary inline" href="{{ url_for('resume') }}">Begin evaluation</a>
+</section>
+{% endblock %}

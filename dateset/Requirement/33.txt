@@ -1,0 +1,27 @@
+I want to build an Encouraging Women into Franchising (EWiF) website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of EWiF and its support for women in franchising.
+
+The Homepage has a main navigation menu at the top with the labels Home, About EWiF, Awards, Regional Meetings, Our Members, and News, Blogs & Resources. It should also include prominent call-to-action buttons labeled “Join our community” and “Become a Member”.
+
+The Homepage should introduce EWiF’s mission, story, and role in supporting women across the franchising community. Use a welcoming hero section with clear messaging about connecting, encouraging, and supporting women in franchising.
+
+The Homepage should clearly present:
+
+• A featured overview of EWiF, including its focus on women in franchising, membership benefits, leadership, and community support.
+
+• A section highlighting upcoming regional networking events, with event dates, times, locations, and the nine UK regions represented by EWiF: Scotland, North East, North West, Midlands, London, South, South West, South Wales, and East.
+
+• A member community section introducing EWiF’s directory of franchise operations and service suppliers, with category labels such as Franchise Operations, Franchise Consultants and Coaching, Franchise Lawyers, Accountants, Banks, Finance and Insurance, Marketing and PR, and Websites and Media.
+
+• Member testimonials presented as a visually prominent community feature.
+
+• An Awards feature promoting the 2026 EWiF Awards, including space for the event date, location, entry deadlines, and calls to action labeled “Enter Awards”, “Become a Sponsor”, and “Book Tickets”. The section may also reference previous winners from 2025, 2024, and 2023.
+
+• A News, Blogs & Resources preview with featured blog articles and resource categories for Potential Franchisors and Potential Franchisees.
+
+• A highlighted resource promotion for the “Curious Women’s Guide to Franchising” and an option to book a complimentary consultation.
+
+• A footer with social media labels or icons for Facebook, X (Twitter), and Instagram, plus visible links labeled Contact Us and Disclaimer.
+
+The Homepage serves as the central overview of EWiF’s community, events, awards, members, and educational resources within a single-page interface.

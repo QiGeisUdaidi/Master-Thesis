@@ -1,0 +1,45 @@
+I want to build an Atlas Copco Group corporate website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for presenting Atlas Copco Group’s business areas, sustainability initiatives, career opportunities, investor information, media content, innovation activities, and corporate information.
+
+The Homepage has a main navigation menu at the top with the sections About us, Sustainability, Careers, Media, Investors, and Innovation.
+
+The Homepage should introduce Atlas Copco Group as a global industrial company and provide an overview of its operations, technologies, people, financial performance, and long-term development.
+
+The Homepage should clearly present:
+
+• An introduction to Atlas Copco Group, including company facts such as its founding in 1873, global presence, workforce, and business scale.
+
+• Four major business areas: Compressor Technique, Vacuum Technique, Industrial Technique, and Power Technique.
+
+• An overview of the technologies, products, services, and industrial solutions provided across these business areas.
+
+• Company strategy, vision, mission, purpose, brands, and long-term targets.
+
+• A Sustainability section presenting topics such as Climate, Circularity, Biodiversity, and Business Ethics.
+
+• Information about sustainability initiatives including the Code of Conduct, Group targets, Annual Report, innovation projects, and the Water for All community program.
+
+• A Careers section highlighting company culture, available career opportunities, student opportunities, employee experiences, diversity and inclusion, learning and development, and global locations.
+
+• Key workforce statistics, including approximately 55,000 employees worldwide and diversity-related metrics.
+
+• An Investors section presenting key financial figures, quarterly reports, annual reports, presentations, financial calendar information, and recent investor-related announcements.
+
+• Important financial metrics such as revenue, operating margin, employee figures, and return on capital employed.
+
+• A Media section featuring recent press releases, company announcements, financial news, media resources, company photos, and video content.
+
+• An Innovation section highlighting technologies that support industrial development and the low-carbon transition.
+
+• Innovation-related content such as the TechTalks podcast and virtual showroom experiences.
+
+• Recent company news, press releases, reports, and featured corporate content displayed using image cards, headlines, dates, and short descriptions.
+
+• Prominent call-to-action buttons for exploring jobs, viewing reports, browsing brands, and learning more about Atlas Copco Group’s business areas.
+
+• Contact information for relevant corporate teams such as sustainability, investor relations, media relations, and talent acquisition.
+
+• Consistent Atlas Copco Group branding with a professional, global, industrial, technology-focused, and sustainability-oriented visual style.
+
+The Homepage serves as the central overview of Atlas Copco Group and presents its business areas, sustainability initiatives, careers, investor information, media resources, innovation activities, and corporate identity within a single-page interface.

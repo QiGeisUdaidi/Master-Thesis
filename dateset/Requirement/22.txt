@@ -1,0 +1,32 @@
+I want to build a Constant Contact Community website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central entry point for community discussions, learning resources, events, product feedback, and marketing support.
+
+The Homepage has a consistent top header with the Constant Contact Community identity, a search field for community content, Login and Sign Up buttons, and a main navigation menu containing:
+
+- Home
+- Discussions
+- Networking
+- Webinars & Events
+- Academy
+- Resources
+- Partners
+
+The Homepage should introduce the community with featured content and a welcoming overview for Constant Contact users, marketers, and community members.
+
+The Homepage should clearly present:
+
+- Featured content from across the community
+- Recent discussions and latest community activity
+- An “Ask the Community” overview with Conversations and Support Questions
+- Discussion topics including Email Marketing and Product Ideas
+- Product feedback categories such as Apps & Integrations, Automation, Contact Management, Delivery, E-mail Marketing, Events Marketing, Landing Pages, Library, and My Account
+- Academy highlights for Courses, Live Training, and On-Demand Training
+- Real customer stories and popular or trending marketing resources
+- Webinars and events
+- Resource highlights including Getting Started articles, Knowledge Base, Free Webinars, Contact Support, Live Ask a Trainer Drop-In Sessions, Developer Resources, Marketing Blog, Professional Services, and Find a Marketing Professional
+- Community quick links for FAQs, Knowledge Base, and Leaderboard
+
+The Homepage should use clearly organized content sections, cards, tabs, and call-to-action buttons to provide a visual overview of the Constant Contact Community’s discussions, education, resources, networking opportunities, webinars, events, and partner content.
+
+The Homepage serves as the central overview of the Constant Contact Community and presents its key content and support areas within a single-page interface.

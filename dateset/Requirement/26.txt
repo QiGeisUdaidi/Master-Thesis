@@ -1,0 +1,23 @@
+I want to build a Cosmic Shambles Network website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for the network and presents its documentaries, series, podcasts, events, and independent creative work within a single-page interface.
+
+The Homepage has a main navigation bar at the top with the labels Home, Films, Events, Podcasts, Blogs, About, Shop, and Contact.
+
+The Homepage should feature a prominent hero banner showcasing the Cosmic Shambles Network branding, with a clear, engaging introduction to the network.
+
+Below the hero area, the Homepage should present featured project cards highlighting the network’s latest documentaries and series. Each card should include a strong visual image, project title, and concise supporting description.
+
+The Homepage should clearly present:
+
+• Featured documentaries and series from the Cosmic Shambles Network.
+
+• An overview of the network’s content areas, including Films, Events, Podcasts, Blogs, and Shop.
+
+• A newsletter signup section near the bottom of the page.
+
+• A footer with quick-link labels for Home, About Us, Trunkman Productions, Robin Ince, and Patreon.
+
+• A “Support Us” area with Patreon information and social media connection icons.
+
+The Homepage serves as the central overview of Cosmic Shambles Network, combining its branding, featured productions, content categories, newsletter signup, support information, and footer resources in one cohesive visual layout.

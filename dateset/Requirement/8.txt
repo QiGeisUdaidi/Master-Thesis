@@ -1,0 +1,51 @@
+I want to build a GovLoop Academy website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for presenting free online learning resources for government employees.
+
+The Homepage should introduce GovLoop Academy as a professional learning platform focused on helping public-sector employees build knowledge and skills across technology, management, career development, and government operations.
+
+The Homepage should clearly present:
+
+• A prominent introduction describing GovLoop Academy as free online learning for government employees.
+
+• A Featured Videos section highlighting selected learning content with video previews, titles, and short descriptions.
+
+• A Quick Explainers section presenting short educational videos on government-related topics.
+
+• A Management Minutes with Mika section focused on management and leadership guidance.
+
+• A Citizen Experience & Digital Services section covering digital government services and citizen experience topics.
+
+• A Cloud section presenting educational content related to cloud technologies and government cloud adoption.
+
+• A Cybersecurity section featuring videos about cybersecurity, risk management, and security challenges in government.
+
+• A Data and Analytics section covering data management, analytics, and data-driven decision making.
+
+• An Automation and AI section presenting content related to artificial intelligence, automation, and emerging technologies in government.
+
+• A Modernization and Optimization section focused on improving government systems, processes, and technology infrastructure.
+
+• A Project Management section presenting learning resources related to planning, execution, and management of government projects.
+
+• A Career section featuring professional development content such as leadership, workplace skills, overcoming imposter syndrome, and effective feedback.
+
+• A Defense Department Spotlight section highlighting learning content related to the Department of Defense.
+
+• An On-Demand Online Trainings section presenting recorded training sessions and educational programs.
+
+• A NextGen Professional Development Trainings section focused on career growth and professional development for government employees.
+
+• An Industry Voices section featuring perspectives and educational content from industry experts.
+
+• Multiple video cards within each content section, with thumbnail images, titles, brief descriptions, and publication-related information.
+
+• A "View All" style label or button associated with major content categories.
+
+• A search bar at the top of the page for discovering learning content by topic.
+
+• Social media references for GovLoop on LinkedIn, Twitter, and Facebook in the header area.
+
+• Consistent GovLoop Academy branding with a professional, educational, government-focused, and easy-to-browse visual style.
+
+The Homepage serves as the central learning overview of GovLoop Academy and presents video-based educational content across technology, cybersecurity, cloud, data, AI, management, career development, and government operations within a single-page interface.

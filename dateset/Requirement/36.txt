@@ -1,0 +1,39 @@
+I want to build a Vectorworks Community Forum website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of the Vectorworks community and its discussion forums. The interface should use a clean, organized single-page forum layout.
+
+The Homepage has a top navigation bar with the labels EXPLORE, ACTIVITY, KBASE, SYSTEM REQUIREMENTS, and MARIONETTE. The upper-right area includes Sign In and Sign Up buttons, and the navigation bar includes a search input box.
+
+The Homepage should introduce the available forum categories through clearly separated sections, including:
+
+• Announcements
+
+• Feedback
+
+• General
+
+• Customization
+
+• Solids Modeling
+
+Each forum category should display its post count and recent activity information, including the latest activity timestamp. Category names, post counts, and timestamps should be arranged in a scannable forum-directory layout using rows or cards.
+
+The Homepage may also include a compact overview of recent community activity, with brief entries for new topics, replies, or user joins, along with timestamps. A Marionette overview area can present headings such as “What’s New,” “Highest Rated,” and “Most Downloaded,” with resource thumbnails and creator information, while preserving the MARIONETTE label in the main navigation.
+
+The Homepage should clearly present:
+
+• A prominent Vectorworks Community Forum identity and page heading
+
+• The main forum category sections: Announcements, Feedback, General, Customization, and Solids Modeling
+
+• Post counts and recent activity timestamps for each category
+
+• The top navigation labels EXPLORE, ACTIVITY, KBASE, SYSTEM REQUIREMENTS, and MARIONETTE
+
+• Sign In and Sign Up buttons
+
+• A visible search input box
+
+• Optional compact previews of recent community activity and Marionette resources
+
+The Homepage serves as the central overview of the Vectorworks Community Forum and presents its forum categories, community activity, and key resource areas within a single-page interface.

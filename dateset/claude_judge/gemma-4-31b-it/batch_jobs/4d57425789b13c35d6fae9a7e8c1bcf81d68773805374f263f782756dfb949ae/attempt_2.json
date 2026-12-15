@@ -1,0 +1,11 @@
+{
+  "batch_id": "msgbatch_018mfdhNmGm4jyPqvSEnGXqp",
+  "submission_status": "accepted",
+  "request_keys": [
+    "6db206a0c37c01fce6327c93ae310aedd8023354f30f2c307923d3890aca3b7e"
+  ],
+  "submitted_at": "2026-11-21T01:18:20",
+  "submitted_epoch": 1795195100.210706,
+  "api_mode": "anthropic_batch",
+  "completed_epoch": 1795195200.7922716
+}

@@ -1,0 +1,12 @@
+{
+  "bf95133daba185d2d3a9d6a2048dc555b37f67a1b58fc2826eaacd201f007310": "Wrong factor inventory for usability: expected ['D5_F1', 'D5_F2', 'D5_F3', 'D5_F4'], received ['D5_F1', 'D5_F1']",
+  "ffb6cc6ef446dec6ba0490bba169424fd89af4cf95be61fb660f62f40178baf6": "Wrong factor inventory for usability: expected ['D5_F1', 'D5_F2', 'D5_F3', 'D5_F4'], received ['D5_F1', 'D5_F1', 'D5_F3', 'D5_F4']",
+  "4e79f93bc98a7bc7b6ba65aa4b901ee529b845da6ddcbe5c86a742b7df13bfd6": "Wrong factor inventory for visual_design: expected ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F4'], received ['D3_F1', 'D3_F2', 'D3_F1', 'D3_F4']",
+  "1667c56744c5bf694294ff56595b212cfb36a43f9d835357ab95d4842e20f50a": "Wrong factor inventory for visual_design: expected ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F4'], received ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F1']",
+  "f8955029e5bfc1f68a9b1e8e8aa06a9b7b9ecbfe7ce53404b977de21b0ac9fb2": "Wrong factor inventory for usability: expected ['D5_F1', 'D5_F2', 'D5_F3', 'D5_F4'], received ['D5_F1', 'D5_F2', 'D5_F2']",
+  "928963b444610554e6767af7b396fc5e5143e173f7f133deb69c3e3a4fc97a5c": "Wrong factor inventory for visual_design: expected ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F4'], received ['D3_F1', 'D3_F2', 'D3_F1', 'D3_F4']",
+  "5fbab00d0534777c90e19b5f356c9b750cecf5e7157ca01086fd1fc54c5ef414": "Wrong factor inventory for visual_design: expected ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F4'], received ['D3_F1', 'D3_F2', 'D3_F1', 'D3_F4']",
+  "af6b1e7012e21e3339d0f1f16181d257ac58e2b507e0e07c24158ae2cd05571b": "Wrong factor inventory for visual_design: expected ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F4'], received ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F2']",
+  "d85ba4cf61a4c648f702a0f4078744525fa20f764a537ae810be218ef8bfd578": "Wrong factor inventory for visual_design: expected ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F4'], received ['D3_F1', 'D3_F2', 'D3_F3', 'D3_F1']",
+  "1c4cfb2b22c2b6f75d398fbc5b3ceade8cf636aedf0c9632164f02dcee5c854c": "Wrong factor inventory for usability: expected ['D5_F1', 'D5_F2', 'D5_F3', 'D5_F4'], received ['D5_F1', 'D5_F1', 'D5_F3', 'D5_F4']"
+}

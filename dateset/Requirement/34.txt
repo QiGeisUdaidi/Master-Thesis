@@ -1,0 +1,49 @@
+I want to build a Finalsite website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of Finalsite’s tools and services for schools. The hero section should feature the headline “Better tools. Stronger schools” with prominent “GET STARTED” and “REQUEST A TOUR” call-to-action buttons.
+
+The Homepage has a main navigation menu at the top with the labels WHAT WE DO, WHO WE SERVE, WHO WE ARE, and LEARNING RESOURCES, along with a visible “GET STARTED” call-to-action button.
+
+The Homepage should introduce Finalsite’s Community Relationship Management Platform and highlight its core product areas. Each area should be presented as a visually distinct content block or card with a short description and an “EXPLORE” button:
+
+• School website design, including award-winning, easy-to-use AI and personalized school websites
+
+• Mass communication tools
+
+• Branded mobile apps
+
+• Enrollment management
+
+• Digital marketing services
+
+The Homepage should clearly present the types of schools Finalsite serves through overview cards for School Districts, Independent Schools, International Schools, Charter Schools, and Catholic Schools. Each card should include a brief description and a visually present discovery button using the relevant labels:
+
+• DISCOVER OUR SCHOOL DISTRICT SOLUTIONS
+
+• DISCOVER OUR INDEPENDENT SCHOOLS SOLUTIONS
+
+• DISCOVER OUR INTERNATIONAL SCHOOLS SOLUTIONS
+
+• DISCOVER OUR CHARTER SCHOOL SOLUTIONS
+
+• DISCOVER OUR CATHOLIC SCHOOL SOLUTIONS
+
+The Homepage should include a “Meet Our Schools” section with a “SEE OUR SCHOOLS” button and a design portfolio showcase featuring school website examples.
+
+The Homepage should include a learning and educational resources overview with cards for Blogs, eBooks & Guides, Free Courses, Events, Product Training, and Webinars. It should also feature a “Featured Resource” area highlighting “The Website Redesign Playbook” with a “DOWNLOAD THE PLAYBOOK” button, plus supporting content areas for “Top Free Courses” and “Top Downloads.”
+
+The Homepage should introduce Finalsite as a company helping schools build stronger communities, using the tagline “One interaction at a time.” It should include overview content about the mission to “Empower schools to thrive,” the company’s history founded in 1999, and the sections “Our mission,” “Our story,” “We’ve been in your shoes,” “Our people,” “Our clients,” and “Our partners.” A “JOB OPENINGS” button should be visibly presented.
+
+The Homepage should include a “Finalsite by the numbers” section displaying the provided company highlights, including “24 Years Zones Supported,” “500+ Employees,” and “5,000+ Public School Families.”
+
+The page should feature client testimonials and a “Get to know Finalsite” section with three overview cards:
+
+• Join the Finalsite team
+
+• Schedule a live demo and see the platform yourself
+
+• Contact Us
+
+Additional call-to-action areas should include “Ready to chat? So are we!” with a visually present “LET’S TALK” button, as well as recurring “GET STARTED” and “REQUEST A TOUR” buttons.
+
+The Homepage serves as the central overview of Finalsite’s school websites, communication tools, mobile apps, enrollment management, marketing services, customer segments, learning resources, company information, testimonials, and portfolio content within a single-page interface.

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Researcher Workspace · Human Evaluation{% endblock %}
+{% block content %}
+<section class="admin-page">
+  <div class="admin-heading">
+    <div><h1>Researcher workspace</h1><p>Participant progress and identity-restored evaluation results for {{ rubric_version }}.</p></div>
+    <div class="admin-actions"><a class="secondary" href="{{ url_for('researcher_export_profiles') }}">Export anonymized profiles</a><a class="secondary" href="{{ url_for('researcher_export_factors') }}">Export factor long table</a><a class="primary" href="{{ url_for('researcher_export_ratings') }}">Export wide ratings</a></div>
+  </div>
+  <div class="admin-summary"><div><strong>{{ profiles|length }}</strong><span>Registered evaluators</span></div><div><strong>{{ ratings|length }}</strong><span>V2 saved ratings</span></div><div><strong>{{ legacy_count }}</strong><span>Preserved legacy ratings</span></div><div><strong>{{ profiles|sum(attribute='completed_sessions') }}</strong><span>V2 completed sessions</span></div></div>
+  <h2>Evaluator progress</h2>
+  <div class="table-scroll"><table><thead><tr><th>Internal ID</th><th>Full Name</th><th>Education</th><th>Major / Field</th><th>Design Experience</th><th>V2 ratings</th><th>Legacy ratings</th><th>V2 sessions</th></tr></thead><tbody>{% for profile in profiles %}<tr><td>{{ profile.evaluator_id }}</td><td>{{ profile.full_name }}</td><td>{{ profile.education_level }}</td><td>{{ profile.major_field }}</td><td>{{ profile.design_experience }}</td><td>{{ profile.rating_count }} / 45</td><td>{{ profile.legacy_rating_count }}</td><td>{{ profile.completed_sessions }} / 3</td></tr>{% else %}<tr><td colspan="8">No evaluators registered yet.</td></tr>{% endfor %}</tbody></table></div>
+  <h2>All saved ratings</h2>
+  <div class="table-scroll results-table"><table><thead><tr><th>Evaluator</th><th>GUI</th><th>Requirement</th><th>Model</th><th>Session</th><th>Order</th><th>Overall status</th><th>Overall score</th><th>Provisional</th><th>Updated</th></tr></thead><tbody>{% for rating in ratings %}<tr><td>{{ rating.evaluator_id }}</td><td>{{ rating.gui_id }}</td><td>{{ rating.requirement_id }}</td><td>{{ rating.model_name }}</td><td>{{ rating.session_number }}</td><td>{{ rating.presentation_order }}</td><td>{{ rating.overall_status }}</td><td>{{ display_number(rating.overall_score) }}</td><td>{{ display_number(rating.provisional_overall_mean) }}</td><td>{{ rating.updated_at }}</td></tr>{% else %}<tr><td colspan="10">No V2 ratings saved yet.</td></tr>{% endfor %}</tbody></table></div>
+</section>
+{% endblock %}

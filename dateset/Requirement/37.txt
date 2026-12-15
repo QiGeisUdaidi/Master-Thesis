@@ -1,0 +1,28 @@
+I want to build a Financial Stability Board (FSB) website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of the FSB’s work promoting international financial stability. The page should present a clear, authoritative layout with the latest news, featured reports, key policy areas, consultation information, and press materials.
+
+The Homepage has a main navigation menu at the top with five primary sections:
+
+- “ABOUT THE FSB”
+- “WORK OF THE FSB”
+- “PUBLICATIONS”
+- “CONSULTATIONS”
+- “PRESS”
+
+The Homepage should introduce the Financial Stability Board as an international body that monitors the global financial system and makes recommendations to promote international financial stability. Include a concise overview of its coordination of national financial authorities and international standard-setting bodies as they develop strong regulatory, supervisory, and other financial sector policies.
+
+The Homepage should clearly present:
+
+- A prominent latest news area with recent FSB updates and dates.
+- A featured reports area highlighting FSB policy documents, reports, and evaluations.
+- An overview of major work areas, including “Financial Innovation and Structural Change,” “Climate-related Risks,” “Cyber Resilience,” “Crypto Assets,” and “Nonbank Financial Intermediation.”
+- A publications overview with policy documents, reports, and evaluations.
+- A consultations overview explaining that FSB consultations generally last 60 days, public responses are published within 15 days of closure, and overview reports are published when final policy documents are approved.
+- A press materials overview covering press releases, speeches and statements, and other press materials.
+- A climate-related financial risks highlight describing international coordination in this area and referencing “Disclosures,” “Data,” “Vulnerability Analysis,” and “Regulatory and supervisory practices and tools.”
+- A set of additional resource sections labeled “Data,” “Video and Audio,” and “Organisation and Members.”
+
+The visual design should communicate the FSB’s institutional and international role through structured content blocks, clear headings, prominent dates, report cards, and an organized professional layout.
+
+The Homepage serves as the central overview of the Financial Stability Board and presents its mission, current information, publications, consultations, press materials, work areas, and additional resources within a single-page interface.

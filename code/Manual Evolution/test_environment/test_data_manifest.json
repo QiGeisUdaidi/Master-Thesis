@@ -1,0 +1,24 @@
+{
+  "database": "C:\\Users\\14348\\Desktop\\Manual Evolution\\test_environment\\human_evaluation_test.db",
+  "rubric_version": "qi_lan_v2_2026-10-13",
+  "accounts": [
+    {
+      "full_name": "Test Complete Evaluator",
+      "pin": "1357",
+      "state": "all 3 sessions complete"
+    },
+    {
+      "full_name": "Test Resume Evaluator",
+      "pin": "2468",
+      "state": "session 1 complete; session 2 has 4/15 ratings"
+    }
+  ],
+  "wide_rows": 64,
+  "factor_rows": 1280,
+  "profile_rows": 2,
+  "contains_examples": [
+    "D3_F4 not_applicable",
+    "D2_F2 cannot_assess",
+    "D4 entire dimension not_applicable"
+  ]
+}

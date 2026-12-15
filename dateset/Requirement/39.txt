@@ -1,0 +1,33 @@
+I want to build a Gourmania culinary website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for Norene Gilletz’s recipes, cookbooks, videos, and culinary services.
+
+The Homepage has a main navigation menu at the top with the labels “HOME”, “RECIPES”, “COOKBOOKS”, “MY FOOD LINE”, “MEDIA”, “WHAT WE DO”, and “NEWSLETTER”.
+
+The Homepage should feature a welcoming banner and introduce the Gourmania culinary content through clearly organized sections, including:
+
+• “What’s Cooking”
+
+• “Favourite Holiday Recipes”
+
+• “Recipe Categories”
+
+• “Browse Videos”
+
+The “Favourite Holiday Recipes” section should display recipe images and titles for dishes including Gefilte Fish, Hamentaschen, Challah, and other recipes.
+
+The Homepage should highlight featured cookbooks, including:
+
+• “The Brain Boosting Diet”
+
+• “Healthy Helpings”
+
+• “The Silver Platter”
+
+The Homepage should include a visual overview of cooking videos, with content such as “Panic-Free Passover Cooking Demo”, “Cooking Demo at Fruit of the Land – Tabbouleh Salad”, “The Best Classic Cheese Noodle Kugel | JOY of KOSHER with Norene Gilletz”, and “Norene Gilletz on Studio 4 with Host Fanny Kiefer”. Video cards should include thumbnails and visible play-button styling.
+
+The Homepage may also present an overview of culinary solutions, including Food Articles, Cookbook Editing and Indexing, Food Photography, Recipe Makeovers, Food Styling, Recipe Development, Food Consultants, and Nutrient Analysis / Food Labels.
+
+The footer should include purchase options for Amazon, Amazon Canada (amazon.ca), and Indigo, along with social media icons for Facebook, Twitter, Instagram, and YouTube.
+
+The Homepage serves as the central overview of Gourmania and presents recipes, cookbooks, videos, holiday cooking inspiration, recipe categories, and culinary services within a single-page interface.

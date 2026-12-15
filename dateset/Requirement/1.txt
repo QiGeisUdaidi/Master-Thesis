@@ -1,0 +1,21 @@
+I want to build a OneDay Cloud website.
+
+When someone opens the site, they arrive at the homepage, which serves as the main entry point to all the platform's services and products.
+
+The homepage has a navigation menu at the top that provides access to different sections of the website.
+
+The homepage should introduce the OneDay Cloud platform and provide entry points to its major products and services.
+
+The homepage should clearly present:
+
+• App Store, where users can access OneClick App and the Digital Business Card Directory.
+
+• Services, including App Store 1Store, Smart Application Designer (SMA), and Ready Backend Design & Hosting for API Developers.
+
+• Learning Hub (OneDay Academy), which provides courses and workshops such as Learn The Dashboard From A To Z, No Code Apps in Dashboard, Website & App Builder, OneDay AI Apps, Webinar & Demo, and App Builder Workshop.
+
+• Company information.
+
+• Contact information.
+
+The homepage serves as the central entry point of the platform and provides a consistent navigation structure for accessing different services.

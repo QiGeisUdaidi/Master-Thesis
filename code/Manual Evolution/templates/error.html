@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<section class="completion"><div class="error-code">{{ code }}</div><h1>Request not allowed</h1><p>{{ message }}</p><a class="primary inline" href="{{ url_for('resume') if session.get('evaluator_id') else url_for('index') }}">Return safely</a></section>{% endblock %}

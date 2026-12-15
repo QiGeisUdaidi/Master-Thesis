@@ -1,0 +1,25 @@
+I want to build a CaseFox legal practice management website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for CaseFox, an AI-assisted legal billing and practice management platform.
+
+The Homepage has a main navigation bar at the top with Features, Solutions, Resources, Pricing, Request a Demo, Enterprise, Login, and Get Started. The navigation should also visibly represent feature categories including Case Management, Legal Billing, LEDES Invoicing, Online Payments, Client Portal, Trust Accounting, and Time & Expense Tracking.
+
+The Homepage should introduce CaseFox with a clear hero section describing its legal billing and practice management capabilities. The hero should include prominent calls to action labeled “Request a Demo,” “Try CaseFox for Free,” and “Get Started.”
+
+The Homepage should clearly present:
+
+• Comprehensive legal billing with split billing, bulk invoice creation, customizable invoices with firm branding, and integrations with QuickBooks and Xero.
+
+• LEDES-compliant invoicing with support for LEDES 1998B and XML 2.0 formats, UTBMS code integration, bulk processing, validation tools, and custom code options.
+
+• Online legal payments supporting credit cards, debit cards, ACH transfers, PayPal, and LawPay.
+
+• Client payment portals, payment automation, IOLTA-compliant trust deposits, and real-time payment recording.
+
+• Core practice management features including case management, client portals, trust accounting, and time and expense tracking.
+
+• A resources overview featuring legal technology, practice management, and billing content, along with a free e-book promotion about mastering legal practice management with CaseFox.
+
+The Homepage should include a structured footer with columns labeled Features, Practice Areas, Resources, Support, and Company. The footer should visibly include relevant labels such as About Us and Contact Us, along with the CaseFox contact details: service@casefox.com, +1-650-352-7655, and 3031 Tisch Way, 110 Plaza W, Milpitas, CA 95035 United States. It should also display the business hours as “Mon-Sat: 24/7 Support.”
+
+The Homepage serves as the central overview of CaseFox and presents its AI-assisted legal billing, invoicing, payment, and practice management capabilities within a single-page interface.

@@ -1,0 +1,25 @@
+I want to build a Trinidad and Tobago Newsday website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central news overview for Trinidad and Tobago. The Homepage should present a clear, editorial newspaper-style layout with current headlines, story previews, publication features, and section highlights.
+
+The Homepage has a main navigation menu at the top with “News,” “Latest News,” “Sports,” and “Sections.” The “Sections” menu may visibly include categories such as “Tobago,” “Business,” “Features,” “Opinion,” and “Special Publications.” The header should also prominently display the NEWSDAY branding/logo.
+
+The Homepage should clearly present:
+
+• A breaking news area with prominent breaking news headlines.
+
+• A “Trending” section showing popular stories with headlines and thumbnail images.
+
+• A “Top Stories” section featuring major current articles.
+
+• An “Editor’s Choice” section highlighting selected articles.
+
+• Section previews for “News,” “Sports,” and “Tobago,” each containing article headlines and supporting thumbnail imagery.
+
+• A “Special Publications” feature introducing publication content, including supplements and financial materials. Example supplement content may include “Trinidad and Tobago Newsday - Thursday January 15th 2026,” while financial materials may include titles such as “Angostura Holdings Ltd Summary Consolidated Financial Statements for the nine months ended September 30, 2025.”
+
+• Visually distinct article cards with category labels, headlines, thumbnail images, bylines, and publication timestamps where appropriate.
+
+The Homepage footer should contain links labeled “About Us,” “Classifieds,” “Advertise,” “Privacy Policy,” and “Contact Us,” along with social media icons for Facebook, Instagram, Twitter, YouTube, and LinkedIn.
+
+The Homepage serves as the central overview of Trinidad and Tobago Newsday and presents breaking news, featured stories, trending content, editorial selections, section previews, and special publications within a single-page interface.

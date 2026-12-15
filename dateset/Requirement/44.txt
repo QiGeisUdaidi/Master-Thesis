@@ -1,0 +1,27 @@
+I want to build a Maxview Realty website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for browsing Shanghai rental properties and residential compounds.
+
+The Homepage has a main navigation menu at the top with Home, Apartment, Villa, Old House, Serviced Apartment, Relocation, Compounds, Map, and About Us.
+
+The Homepage should feature a large property search area with visible filters for:
+
+• Property type
+
+• Area
+
+• Bedrooms
+
+• Price range
+
+• Keywords
+
+The Homepage should introduce the available rental property categories, including apartments, villas, old houses, and serviced apartments.
+
+The Homepage should clearly present a “Latest Properties” section organized by the districts Puxi and Pudong, with property types including apartments, villas, old houses, and serviced apartments. Property cards may include a property image, monthly rental price, size in square meters, bedroom count, location area, and property ID. Featured examples include Casa Lakeville in the Xintiandi area, with a size of 127 sqm and a monthly rent of 32,000 yuan.
+
+The Homepage should also include a “Popular Compounds” section displaying featured residential communities. Compound cards may present the compound image, name in English and Chinese, location area, available bedroom options, rental price range, property classification, and a brief description of amenities. Featured examples include One Park Avenue.
+
+The Homepage should maintain a clean real-estate layout with prominent property imagery, clear pricing and location information, organized property categories, and consistent Maxview Realty branding.
+
+The Homepage serves as the central overview of Maxview Realty and presents property search tools, latest rental listings, and popular residential compounds within a single-page interface.

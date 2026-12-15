@@ -1,0 +1,39 @@
+I want to build a Caplugs industrial products e-commerce website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for browsing industrial product categories, resources, and company information.
+
+The Homepage has a prominent main navigation menu at the top with the labels:
+
+- Product Protection & Finishing
+- Product Line
+- Material Specifications
+- Search By Industry
+
+The Homepage should feature four prominent product category cards in a clear visual layout:
+
+- Product Protection & Finishing
+- Hi-Temp Masking & Hooks
+- Tape Products
+- Custom Design Products
+
+Each featured category card should include a representative visual treatment and clearly displayed category name.
+
+The Homepage should introduce Caplugs as an industrial products provider and present a concise overview of its product categories and resources. It should clearly present:
+
+- Product category discovery through the four featured category cards
+- A Product Line overview representing Masking Products, Custom Design Products, and Tape Products
+- Industry-focused product discovery for Automotive, Hydraulics, Electronics, Masking Products, Packaging, Pipe Protection, Metal Fabrication, Aerospace, and Oilfield
+- Access to plastics and rubber material specification resources
+- A visual, commerce-oriented presentation consistent with an industrial product catalog
+
+The Homepage should include a comprehensive footer with clearly separated sections:
+
+- Products
+- Industry Search
+- Plastics Resources
+- Company Info
+- Account Management
+
+The footer should visibly include relevant labels such as Material Specifications and Contact & Locations, along with the available industry categories: Automotive, Hydraulics, Electronics, Masking Products, Packaging, Pipe Protection, Metal Fabrication, Aerospace, and Oilfield.
+
+The Homepage serves as the central overview of Caplugs industrial products and resources, presenting product categories, industry solutions, navigation labels, and company information within a single-page interface.

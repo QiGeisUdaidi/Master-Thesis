@@ -1,0 +1,23 @@
+I want to build a Spotify-like music streaming website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for discovering curated music content.
+
+The Homepage has a main navigation bar at the top with a Home icon, a search bar with the placeholder text “What do you want to play?”, and options for Premium, Support, Download, Install App, Sign up, and Log in.
+
+The Homepage should introduce a personalized music discovery experience with clearly organized content sections.
+
+The Homepage should clearly present:
+
+• A “Trending songs” section with music cards showing song titles, artist names, artwork, and playback controls.
+
+• A “Popular artists” section with artist cards, including Taylor Swift and other artist entries with profile artwork and names.
+
+• A “Popular albums and singles” section with album cards such as “Lover” by Taylor Swift and other album or single artwork, titles, and artist names.
+
+• Curated playlist content, including playlist cards such as “Today's Top Hits,” “Fresh Finds Pop,” “Pop Rising presents Best Pop Songs of 2025,” and “2025 pop songs you may have missed.”
+
+• Music discovery categories and genre labels such as New Releases, Pop, K-pop, Hip-Hop, Mandopop, Charts, Podcast Charts, Educational, Documentary, Comedy, Fresh Finds, and EQUAL.
+
+The Homepage should use a structured card-based layout that makes songs, artists, albums, playlists, and genres easy to scan, with prominent artwork, clear titles, artist information, and consistent media controls.
+
+The Homepage serves as the central overview of the music streaming service and presents trending music, popular artists, albums, singles, playlists, and browse categories within a single-page interface.

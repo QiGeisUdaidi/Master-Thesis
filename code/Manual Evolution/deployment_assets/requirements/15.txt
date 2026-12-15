@@ -1,0 +1,35 @@
+I want to build a Beyond Borders Gazette website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for news covering the California and Baja California border region and related regional, national, international, and binational topics.
+
+The Homepage has a main navigation menu across the top with HOME, REGIONAL, FINANCE, LEGAL, BUSINESS, FAMILY, ARTS & CULTURE, FOOD, POLITICS, MEDICINE, ENTERTAINMENT, TRAVEL, and ABOUT US. The Beyond Borders Gazette logo should be prominently displayed in the header.
+
+The Homepage should introduce the publication through a polished news-magazine layout featuring:
+
+• A breaking news carousel with prominent featured headlines.
+
+• A featured posts slider with large editorial images and story headlines.
+
+• A latest news grid presenting recent articles from various categories, including Regional, Business, Politics, Legal, Finance, Family, Arts & Culture, Food, Medicine, Entertainment, and Travel.
+
+• Clear category labels and concise article excerpts within the news sections.
+
+• A regional news overview covering the California and Baja California border region, including themes such as NATIONAL, BINATIONAL, INTERNATIONAL, and ECOLOGY.
+
+• Business news highlights covering local and regional business topics, including Agriculture, Expos, and Success Stories.
+
+• Politics highlights covering local, regional, national, and binational politics, including governors’ addresses, legislative reforms, congressional campaigns, and bilateral discussions between the US and Mexico.
+
+• Legal news highlights covering immigration law, consumer protection, customs regulations, labor policy, human trafficking legislation, and government benefits disputes.
+
+The Homepage should include a footer with three content columns:
+
+• BREAKING NEWS, showing recent headlines.
+
+• NEWS ACTIVITIES, displaying recent article images.
+
+• RECENT COMMENTS, listing recent user comments.
+
+The footer should also include a FOLLOW US section with social media icons for Facebook, Twitter, Google+, and YouTube.
+
+The Homepage serves as the central overview of Beyond Borders Gazette and presents its news categories, featured stories, regional coverage, and supporting editorial content within a single-page interface.

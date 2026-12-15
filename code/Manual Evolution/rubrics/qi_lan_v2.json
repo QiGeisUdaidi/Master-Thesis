@@ -1,0 +1,441 @@
+{
+  "rubric_version": "qi_lan_v2_2026-10-13",
+  "source_document": "Qi Lan Dimensions_and_Rubrics.docx",
+  "evaluation_inputs_and_scope": "Evaluate the visible single-page GUI using only the supplied requirement and screenshot. Assess visible content, spatial organization, visual presentation, recognizable controls, and information meaning. Do not infer actual interaction outcomes, hidden states, backend behavior, or user performance.",
+  "pre_scoring_instruction": "Identify core requirements from the supplied requirement before inspecting model outputs. Judge severity by its impact, not by error count alone.",
+  "general_scale": [
+    {
+      "score": 1,
+      "meaning": "Largely unmet",
+      "boundary": "The factor largely fails; its core quality is not established."
+    },
+    {
+      "score": 2,
+      "meaning": "Substantially deficient",
+      "boundary": "A major problem substantially affects core content or a principal region."
+    },
+    {
+      "score": 3,
+      "meaning": "Basically met",
+      "boundary": "Core quality is established, but noticeable problems require substantive revision."
+    },
+    {
+      "score": 4,
+      "meaning": "Well met",
+      "boundary": "Only minor local problems remain, without affecting core quality."
+    },
+    {
+      "score": 5,
+      "meaning": "Fully met",
+      "boundary": "No identifiable substantive problem is visible under the standardized viewing conditions."
+    }
+  ],
+  "aggregation_rules": [
+    "Assign an integer score from 1 to 5 to each factor.",
+    "Calculate the dimension summary as the unweighted mean of its applicable, assessable factors, and report two decimal places.",
+    "Retain the factor score vector and evidence for every factor.",
+    "If a required factor cannot be assessed, mark the dimension result as incomplete rather than silently removing that factor and reporting a complete score.",
+    "Exclude a not-applicable factor only with an explicit reason."
+  ],
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "Visual Organization",
+      "core_question": "How coherently is the visible content spatially organized within the single-page screenshot?",
+      "evaluation_scope": "Spatial placement, visual priority, grid structure, grouping, proportions, density, and whitespace.",
+      "supporting_checks": [
+        "Whether elements are unintentionally misaligned, overlapping, clipped, fragmented, or awkwardly positioned.",
+        "Whether the visible page forms a coherent single-page composition."
+      ],
+      "important_boundaries": [
+        "Do not assess requirement compliance of content; this belongs to D2.",
+        "Do not assess color harmony, physical text legibility, or recurring component styling; these belong to D3.",
+        "Do not assess wording or information meaning; these belong to D5.",
+        "Font size may provide evidence about visual hierarchy in D1, while its legibility belongs to D3. Explain the distinct impact on each factor.",
+        "Do not infer actual browsing efficiency.",
+        "Assign misalignment, overlap, clipping, or fragmentation to the affected scored factor. Use overall page coherence as a cross-check, not as an additional sixth or seventh weighted factor."
+      ],
+      "dimension_na_allowed": false,
+      "factors": [
+        {
+          "id": "D1_F1",
+          "name": "Visual hierarchy and focal clarity",
+          "description": "Visual hierarchy and focal clarity",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Primary and secondary information are almost indistinguishable, with no recognizable focal point.",
+            "2": "Core information has substantially confused priorities; competing elements or secondary content overwhelm the intended focus.",
+            "3": "The main hierarchy is recognizable, but local priorities or focal points are noticeably unclear.",
+            "4": "The hierarchy is clear, with only minor local focal issues.",
+            "5": "Priorities and focal points are consistently clear, with no substantive hierarchy conflicts."
+          }
+        },
+        {
+          "id": "D1_F2",
+          "name": "Alignment and grid coherence",
+          "description": "Alignment and grid coherence",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Widespread misalignment or layout conflicts largely destroy spatial order.",
+            "2": "Major regions show severe or repeated misalignment that clearly disrupts the layout.",
+            "3": "A basic grid is established, but noticeable local or repeated alignment problems remain.",
+            "4": "Alignment is stable, with only a few minor deviations.",
+            "5": "Alignment and the grid are clear and consistent, without substantive unintended misalignment."
+          }
+        },
+        {
+          "id": "D1_F3",
+          "name": "Grouping of related elements",
+          "description": "Grouping of related elements",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Most related elements cannot be recognized as belonging to the same group.",
+            "2": "Core elements are incorrectly grouped or clearly separated, making principal associations difficult to identify.",
+            "3": "Main groups are established, but some related elements are organized unclearly.",
+            "4": "Related elements are generally grouped appropriately, with only minor local problems.",
+            "5": "Related elements form clear groups with unambiguous boundaries."
+          }
+        },
+        {
+          "id": "D1_F4",
+          "name": "Balance and proportions",
+          "description": "Balance and proportions",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Severe proportional imbalance compresses or visually overwhelms core regions.",
+            "2": "Major regions are clearly unbalanced, substantially weakening the overall composition.",
+            "3": "Overall proportions are established, but some regions have inappropriate size or visual weight.",
+            "4": "Proportions are appropriate, with only minor local imbalance.",
+            "5": "Visual weight and regional proportions are harmonious and appropriate for the content."
+          }
+        },
+        {
+          "id": "D1_F5",
+          "name": "Density and whitespace",
+          "description": "Density and whitespace",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Widespread crowding or excessive dispersion makes content organization difficult to identify.",
+            "2": "Core regions are excessively dense or sparse, substantially hindering visual inspection.",
+            "3": "Overall density is acceptable, but some regions are noticeably crowded or disconnected by excessive space.",
+            "4": "Density and whitespace are appropriate, with only minor local issues.",
+            "5": "Content density is appropriate, and whitespace consistently supports grouping and hierarchy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "Content Fidelity",
+      "core_question": "How completely and correctly does the visible non-interactive content in the screenshot correspond to the supplied GUI requirement, without materially unsupported additions?",
+      "evaluation_scope": "Explicitly required non-interactive content, such as headings, descriptions, dates, product information, image subject matter, data, and explanatory text.",
+      "supporting_checks": [
+        "Correspondence between the requirement and the generated screenshot."
+      ],
+      "important_boundaries": [
+        "Control presence, control type, and action labels belong to D4.",
+        "Physical legibility belongs to D3; clarity of information meaning belongs to D5.",
+        "When the required content is missing, points will only be deducted from the completeness factor; when the required content is presented but incorrect, points will only be deducted from the correctness factor. The same content issue shall not be deducted repeatedly from both factors.",
+        "Evaluate content that the requirements explicitly allow the generator to determine freely against the permitted scope. Do not judge it as incorrect by comparing it with external facts that the requirements neither provide nor require verification of.",
+        "Decorative elements, reasonable layout choices, and examples or placeholder content permitted by the requirements should not be classified as unsupported substantive additions solely because they are not individually specified in the requirements.",
+        "The Requirement Coverage dimension comprises three factors: Completeness, Correctness, and Control of Unsupported Additions. Score each factor independently and calculate the dimension score as the unweighted arithmetic mean of the applicable, assessable factor scores. Do not assign a separate holistic score. For Control of Unsupported Additions, assign higher scores when unsupported or unauthorized substantive additions are fewer and have less impact."
+      ],
+      "special_rules": [
+        "If no verifiable information is presented, mark correctness as cannot assess, rather than assigning 5.",
+        "(For example:",
+        "the requirements specify the need to display the event date and location, yet neither of these items is shown on the page.",
+        "- Completeness: Points deducted due to missing content.",
+        "- Correctness: There is no content to check, and it should be marked as \"Cannot assess\".",
+        "\"No errors found\" here refers to the absence of information that can be checked, but it does not necessarily mean that the content is completely correct.)",
+        "If information is present but the requirement does not specify its value, assess only the explicitly constrained aspects.",
+        "(For example:",
+        "the requirement is: \"Display three types of coffee along with their euro prices. The names and prices are to be determined at your discretion.\"",
+        "The page displays three types of coffee, priced at €3, €4, and €5 respectively. You can check:",
+        "- Whether three types of coffee are displayed;",
+        "- Whether the price has been provided;",
+        "- Whether to use euros.",
+        "But just because you think \"the latte should be sold at €4.50\" doesn't mean that €4 is incorrect. The value determined by the demand should not be judged as incorrect based on the criteria set by the evaluator.)",
+        "If presence can be established but the text cannot be reliably read, record presence, mark correctness as cannot assess, and score the display problem in D3."
+      ],
+      "dimension_na_allowed": false,
+      "factors": [
+        {
+          "id": "D2_F1",
+          "name": "Completeness",
+          "description": "Completeness of explicitly required visible content",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Core non-interactive content is largely absent, with only isolated corresponding items.",
+            "2": "Major omissions of core content leave principal requirements substantially incomplete.",
+            "3": "The core topic and main content are established, but noticeable content omissions remain.",
+            "4": "Core content is complete, with only a few missing non-core details.",
+            "5": "All explicitly required non-interactive content is present."
+          }
+        },
+        {
+          "id": "D2_F2",
+          "name": "Correctness",
+          "description": "Correctness of explicitly required visible information",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Most presented, verifiable core information is incorrect or seriously contradictory.",
+            "2": "Major core information errors or repeated errors substantially alter the required meaning.",
+            "3": "Principal information is generally correct, but substantive local errors remain.",
+            "4": "Core information is correct, with only minor non-core inaccuracies.",
+            "5": "All presented, verifiable information conforms to the requirement."
+          }
+        },
+        {
+          "id": "D2_F3",
+          "name": "Absence of materially unsupported additions",
+          "description": "Materially unsupported visible additions",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Unsupported additions dominate the page and seriously change its topic or required meaning.",
+            "2": "Added information materially misleads users about core content or changes the page purpose.",
+            "3": "Noticeable unsupported additions occur, but the core topic remains intact.",
+            "4": "Only minor unsupported additions occur, without changing the principal meaning.",
+            "5": "No materially unsupported additions occur; reasonable supplementary content remains within the permitted scope."
+          }
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "name": "Visual Language Quality",
+      "core_question": "How coherent, legible, and visually consistent is the visible design language of the screenshot?",
+      "evaluation_scope": "Color use, contrast, typography, text legibility, and the visual conventions of recurring components.",
+      "important_boundaries": [
+        "Do not reward a preferred style or add requirements for modernity or innovation.",
+        "Content coverage and correctness belong to D2.",
+        "Spatial conflicts among elements belong to D1; text rendering problems belong to this dimension.",
+        "Apparent actionability belongs to D4; consistency of recurring control styles belongs to D3.",
+        "Whether text can be read belongs to D3; whether its meaning is clear belongs to D5."
+      ],
+      "special_rules": [
+        "Dimension score: The dimensional score is the equal-weighted arithmetic mean of the scores of applicable and evaluable factors. A score of 5 must be supported by observable evidence, such as consistent rules followed by repetitive similar components in relevant visual attributes. A full score cannot be given solely due to the lack of a comparison object."
+      ],
+      "dimension_na_allowed": false,
+      "factors": [
+        {
+          "id": "D3_F1",
+          "name": "Color Harmony and Palette Coherence",
+          "description": "A. Whether colors work well together; whether choices appear purposeful; whether the palette is applied consistently; and whether recurring colors have coherent visual roles.",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Color relationships and roles conflict widely, with no unified visual convention.",
+            "2": "Core regions show serious color clashes or repeated inconsistencies in color roles.",
+            "3": "A basic palette is established, but noticeable harmony or role-consistency problems remain.",
+            "4": "Colors are harmonious and roles generally consistent, with only minor local deviations.",
+            "5": "The palette is harmonious and consistently applied, with clear and stable roles for recurring colors."
+          }
+        },
+        {
+          "id": "D3_F2",
+          "name": "Contrast and Visual Discriminability",
+          "description": "B. Whether text is distinguishable from its background; whether controls and foreground elements are distinguishable; and whether important visual layers can be differentiated.",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Principal text or visual layers are widely indistinguishable.",
+            "2": "Core text, foreground elements, or controls are seriously difficult to distinguish.",
+            "3": "Principal elements are distinguishable, but contrast is noticeably insufficient in some important regions.",
+            "4": "Important elements are clear, with only local, non-core contrast problems.",
+            "5": "All applicable text, foreground elements, and visual layers are clearly distinguishable."
+          }
+        },
+        {
+          "id": "D3_F3",
+          "name": "Typography and Text Legibility",
+          "description": "C. Appropriate font sizes; consistent font weights and styles; overall text legibility; and absence of problematic text overlap or clipping.",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Principal text is widely difficult to read, and typographic treatment largely fails.",
+            "2": "Critical text is noticeably difficult to read, or severe clipping and overlap impede reading.",
+            "3": "Principal text is readable, but some font-size, style, or rendering problems are noticeable.",
+            "4": "Typography is appropriate and generally consistent, with only minor local issues.",
+            "5": "Font sizes, weights, and styles are appropriate and consistent, with no substantive text-rendering problems."
+          }
+        },
+        {
+          "id": "D3_F4",
+          "name": "Component Coherence",
+          "description": "D. Consistent visual treatments of recurring components; consistent representation of the same component type; and coherent visual conventions across repeated patterns.",
+          "not_applicable_allowed": true,
+          "not_applicable_rule": "Dimension score: The dimensional score is the equal-weighted arithmetic mean of the scores of applicable and evaluable factors. Factor D is only scored when the screenshot contains comparable and repetitive similar components; otherwise, it is marked as N/A. A score of 5 must be supported by observable evidence, such as consistent rules followed by repetitive similar components in relevant visual attributes. A full score cannot be given solely due to the lack of a comparison object.",
+          "rubric": {
+            "1": "Components of the same type widely use conflicting styles, with no unified convention.",
+            "2": "Principal recurring components show serious or repeated visual inconsistencies.",
+            "3": "A basic component convention is established, but components of the same type show noticeable differences.",
+            "4": "Components of the same type are visually consistent, with only a few minor differences.",
+            "5": "Recurring components consistently follow clear and coherent visual conventions."
+          }
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "name": "Component Recognizability",
+      "core_question": "When the GUI requirement explicitly specifies user actions, how clearly are the corresponding visible controls represented as recognizable and apparently actionable interface components?",
+      "evaluation_scope": "The presence of explicitly required controls, their recognizability as interaction components, their suitability for the requested action, and their action labels.",
+      "important_boundaries": [
+        "Visible search fields, buttons, and other interactive controls are included.",
+        "Do not assess whether clicking, searching, submitting, downloading, or navigating succeeds.",
+        "Do not assess hover states, expanded menus, or error states not shown in the screenshot.",
+        "Do not penalize a single-page prototype for lacking actual navigation behavior.",
+        "Missing controls reduce control coverage only. Evaluate recognizability, type, and labels for the corresponding controls that are present, without penalizing the same absence again.",
+        "If all corresponding controls are absent, recognizability, type appropriateness, and label clarity cannot be assessed; score coverage according to the omissions."
+      ],
+      "supporting_checks": [
+        "Buttons, calls to action (CTAs), search fields, input fields, navigation controls, forms, menus, dropdowns, tabs, filters, selectors, login controls, apply controls, download controls, explore or view controls, and other explicitly requested interaction entry points.",
+        "Apparent actionability clarifies recognizability; it is not an additional fifth factor."
+      ],
+      "special_rules": [
+        "Dimension score: the unweighted mean of all four factors when applicable and assessable. If the requirement specifies no user action, D4 is not applicable."
+      ],
+      "dimension_na_allowed": true,
+      "dimension_na_rule": "If the requirement specifies no user action, the entire D4 dimension is not applicable and a reason is required.",
+      "factors": [
+        {
+          "id": "D4_F1",
+          "name": "Recognizability and apparent actionability",
+          "description": "Recognizability as an interaction control",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Presented principal entry points are almost impossible to recognize as controls.",
+            "2": "Critical entry points are difficult to distinguish from static content, seriously hindering recognition.",
+            "3": "Principal entry points are recognizable, but some controls have noticeably ambiguous appearances.",
+            "4": "Entry points are readily recognizable, with only minor non-core problems.",
+            "5": "All presented entry points are clearly recognizable as the corresponding controls."
+          }
+        },
+        {
+          "id": "D4_F2",
+          "name": "Appropriateness of control type",
+          "description": "Visual appropriateness of the component type for the requested action",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Principal actions are generally represented by clearly inappropriate component types.",
+            "2": "The component type for a core action is seriously inappropriate.",
+            "3": "Principal types are generally appropriate, but noticeable local mismatches remain.",
+            "4": "Types are appropriate, with only minor local issues.",
+            "5": "All presented control types are appropriate for the requested actions."
+          }
+        },
+        {
+          "id": "D4_F3",
+          "name": "Clarity of action labels",
+          "description": "Clarity of labels corresponding to the intended action",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Principal labels are generally incorrect or fail to express the intended actions.",
+            "2": "Labels for core actions are seriously misleading or ambiguous.",
+            "3": "Principal actions are understandable, but some labels require additional inference.",
+            "4": "Labels clearly correspond to actions, with only minor non-core ambiguity.",
+            "5": "Labels or explicit visible context accurately convey all corresponding actions."
+          }
+        },
+        {
+          "id": "D4_F4",
+          "name": "Coverage of required controls",
+          "description": "Presence of important requested controls",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Principal required entry points are largely absent.",
+            "2": "Major omissions affect core entry points.",
+            "3": "Core entry points are present, but noticeable omissions of secondary entry points remain.",
+            "4": "Principal entry points are complete, with only a few missing non-core entry points.",
+            "5": "All explicitly required entry points are present."
+          }
+        }
+      ]
+    },
+    {
+      "id": "D5",
+      "name": "Information Clarity",
+      "core_question": "At first inspection, how clearly can the page purpose, visible information, wording, and content relationships be understood from the screenshot alone?",
+      "evaluation_scope": "The purpose communicated by the page, the meaning of non-action wording, the context needed to interpret information, and semantic relationships among visible information.",
+      "important_boundaries": [
+        "Whether action labels express intended actions belongs to D4. D5 covers non-action labels, such as metric names, content categories, and chart annotations.",
+        "Physical reading difficulties caused by typography or contrast belong to D3.",
+        "Whether information conforms to the requirement belongs to D2.",
+        "Spatial grouping belongs to D1; clarity of information associations and meaning belongs to D5.",
+        "A page may be clear while failing the requirement. A low D2 score does not automatically require a low D5 score.",
+        "Do not assess actual task completion time, learning effort, or user satisfaction."
+      ],
+      "dimension_na_allowed": false,
+      "factors": [
+        {
+          "id": "D5_F1",
+          "name": "Clarity of page purpose",
+          "description": "Clarity of the visible page purpose",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "The principal purpose cannot be reliably identified.",
+            "2": "The purpose can only be guessed, with serious ambiguity about the core purpose.",
+            "3": "The purpose is broadly understandable, but some expressions cause noticeable confusion.",
+            "4": "The purpose is clear, with only minor local ambiguity.",
+            "5": "Visible content clearly communicates the purpose without unnecessary inference."
+          }
+        },
+        {
+          "id": "D5_F2",
+          "name": "Clarity of wording, headings and terminology",
+          "description": "The semantic clarity and comprehensibility of visible text, non-action titles, labels, and terminology",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Core wording is generally difficult to understand or contradictory.",
+            "2": "Critical wording or terminology is seriously ambiguous and substantially affects understanding.",
+            "3": "Principal wording is understandable, but some terms or headings require additional inference.",
+            "4": "Expressions are clear, with only minor non-core ambiguity.",
+            "5": "All applicable wording, headings, and non-action labels are clear and understandable."
+          }
+        },
+        {
+          "id": "D5_F3",
+          "name": "Sufficiency of context",
+          "description": "Sufficiency of contextual information for interpreting visible content",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "Core information lacks the explanation needed to understand its meaning.",
+            "2": "Important information lacks units, scope, referents, or explanation, substantially misleading interpretation.",
+            "3": "Principal information can be interpreted, but some contextual information is noticeably insufficient.",
+            "4": "Principal context is sufficient, with only minor missing details.",
+            "5": "Visible information includes the context needed for interpretation, without substantive gaps."
+          }
+        },
+        {
+          "id": "D5_F4",
+          "name": "Clarity of information relationships",
+          "description": "Clarity of relationships among visible information",
+          "not_applicable_allowed": false,
+          "not_applicable_rule": "",
+          "rubric": {
+            "1": "The associations, correspondence, or relationships of most information cannot be understood.",
+            "2": "Core information relationships are seriously ambiguous or contradictory.",
+            "3": "Principal relationships are established, but some correspondences require inference.",
+            "4": "Relationships are clear, with only minor local ambiguity.",
+            "5": "Information associations and relationships are explicit, without unnecessary assumptions."
+          }
+        }
+      ]
+    }
+  ]
+}

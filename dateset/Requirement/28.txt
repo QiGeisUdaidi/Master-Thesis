@@ -1,0 +1,39 @@
+I want to build a Cronin Ford North dealership website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for browsing vehicles, dealership services, financing resources, and vehicle ownership support.
+
+The Homepage has a main navigation menu at the top with New Inventory, Pre-Owned Inventory, Cronin Customs, Work Trucks, Finance, Value My Car, Service & Parts, Cronin Cares, and About CFN.
+
+The Homepage should feature a prominent vehicle search tool with filters for:
+
+• Vehicle type
+
+• Year
+
+• Make
+
+• Model
+
+• Body style
+
+The Homepage should introduce the dealership’s featured offerings through content sections highlighting Cronin Customs, pre-owned vehicle transparency, and service options.
+
+The Homepage should clearly present:
+
+• A “Browse New Models” section with quick links for the Ford Bronco, Escape, Expedition, Expedition Max, and Explorer.
+
+• An overview of new Ford inventory and pre-owned cars, trucks, and SUVs from multiple manufacturers.
+
+• A Cronin Customs feature highlighting customized vehicle services.
+
+• A pre-owned vehicle transparency feature.
+
+• A Service & Parts overview mentioning oil changes, brake service, general maintenance, Ford Mobile Service, and Ford Pick Up and Delivery service.
+
+• A Finance overview featuring vehicle financing, leasing and financing information, an online credit application, a payment calculator, and trade-in appraisal resources.
+
+• A “Value My Car” overview featuring trade-in appraisal support with search options by Model or VIN and vehicle details including year, make, model, and trim.
+
+• A Work Trucks section and dealership-focused highlights for Cronin Cares and About CFN.
+
+The Homepage serves as the central overview of Cronin Ford North and presents vehicle discovery, featured dealership services, financing resources, trade-in support, and popular Ford models within a single-page interface.

@@ -1,0 +1,19 @@
+I want to build a Drupal GitLab Repository website.
+
+When someone opens the site, they arrive at the Homepage for the **drupal** project under the **project** namespace at `https://git.drupalcode.org/`. The Homepage serves as the central overview of the repository in a single-page interface.
+
+The Homepage has a top navigation bar with the **Explore** label and repository controls. A left sidebar contains the **Code** section with navigation labels for **Repository**, **Commits**, **Branches**, and **Tags**.
+
+The main repository overview should prominently display:
+
+- **drupal** as the project name
+- The namespace label **project**
+- **47,013 Commits**
+- **42 Branches**
+- **735 Tags**
+- A visible **README** link or section
+- The project creation date: **March 29, 2019**
+
+The Homepage should clearly present the repository as a Drupal GitLab project, with the statistics arranged as prominent overview items and the README and creation information included in the project summary.
+
+The Homepage serves as the central overview of the **drupal** repository and presents its key repository statistics, project metadata, README access, and visible repository navigation within a single-page interface.

@@ -1,0 +1,27 @@
+I want to build a Baltimore Baseball website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of Orioles news, analysis, columns, podcasts, and Baltimore-area baseball coverage.
+
+The Homepage has a horizontal main navigation menu at the top with THE BIRD TAPES, PETER SCHMUCK, RICH DUBROFF, CALLING THE PEN, and ABOUT US. The header also includes the BALTIMORE Baseball.com logo and a prominent “SUBSCRIBE TO THE BIRD TAPES” button.
+
+The Homepage should prominently feature the latest Orioles news at the top, including the headline “Orioles' 2026 staff won't include Ranger Suárez who reportedly has deal with Red Sox.” Featured and recent articles should display a thumbnail image, headline, and publication date.
+
+The Homepage should clearly present:
+
+• A featured news area focused on the latest Orioles coverage.
+
+• A MAILBAG section with recent articles in the left sidebar.
+
+• A PETER SCHMUCK section with recent columns, including coverage of Hall of Fame voting and Orioles roster analysis.
+
+• A THE BIRD TAPES section with recent podcast episodes and articles, including “Bird Tapes Podcast: Interviewing Earl Weaver's Award-Winning Biographer.”
+
+• A RICH DUBROFF area for Orioles reporting and analysis.
+
+• A CALLING THE PEN area for Orioles opinion pieces and commentary.
+
+• Consistent article cards using thumbnail images, headlines, brief excerpts where appropriate, and publication dates.
+
+The Homepage footer should include an ABOUT US label and identify BaltimoreBaseball.com as a source of insight and analysis on the Orioles, their minor league affiliates, and the Baltimore-area high school and college baseball scene.
+
+The Homepage serves as the central overview of Baltimore Baseball content and presents featured stories, recurring editorial sections, podcast coverage, and recent articles within a single-page interface.

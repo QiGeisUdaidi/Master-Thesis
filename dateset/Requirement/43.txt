@@ -1,0 +1,31 @@
+I want to build a Kitten Enterprises website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for the company’s filtration and cleanroom products and services. The Homepage should present Kitten Enterprises as an ISO-certified manufacturer.
+
+The Homepage has a main navigation menu at the top with the labels “About Kitten”, “FiltroUNO”, “SteriUNO”, “Jobs & Careers”, and “Services”, along with a prominent “Get Quote” button.
+
+The Homepage should introduce the company’s two main brands:
+
+• “FiltroUNO” for filtration solutions, including filtration products such as cartridges, bags, pads, and housing.
+
+• “SteriUNO” for cleanroom products, including cleanroom garments, accessories, and sterilization-related solutions.
+
+The Homepage should clearly present:
+
+• A hero section introducing Kitten Enterprises as an ISO-certified manufacturer specializing in filtration and cleanroom products.
+
+• Downloadable catalogue buttons for filtration and cleanroom products, including “Download-Filtration-Brochure” and “Download-Cleanroom-Brochure”.
+
+• An “Industries We Serve” section with visually distinct cards or categories for Automotive, Beverages, Chemical, FMCG, Healthcare, Liquor, Oil & Refinery, and Pharma & Bio.
+
+• An overview of solutions for pharmaceutical and biotechnology applications, including filtration products, sterilization process equipment, and cleanroom garments and accessories.
+
+• An overview of food and FMCG applications, including cleanroom garments, filter bags and cartridges, sticky mats, washable shoes, reels and pouches, and Tyvek Bowl covers.
+
+• A company overview highlighting Kitten Enterprises’ 20-year history, ISO certifications, and values such as teamwork, quality, and innovation.
+
+• Contact information with a phone number and email address.
+
+The Homepage may include a footer containing an “INDUSTRIES” section with labels such as “FOOD Industry”, “FMCG Industry”, “Pharmaceutical and Biotechnology”, “Healthcare”, “Liquor”, “Automotive”, and “Oil and power refinery”; a “QUICK LINKS” section with “About Kitten” and “Products”; social media icons for Facebook, Twitter, LinkedIn, and Instagram; and labels for “Privacy Policies” and “Terms and Conditions”.
+
+The Homepage serves as the central overview of Kitten Enterprises, presenting its brands, filtration and cleanroom capabilities, industry applications, catalogues, contact information, and primary calls to action within a single-page interface.

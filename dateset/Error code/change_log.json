@@ -1,0 +1,458 @@
+{
+  "from": "0.1",
+  "to": "0.2",
+  "changes": [
+    {
+      "code": "VL-06",
+      "operation": "category",
+      "parent": "",
+      "rule": {
+        "name": "Broken image placeholder",
+        "Operational definition": "A non-required image slot visibly displays a broken-image icon or unambiguous image fallback text instead of the intended picture.",
+        "Include when": "A visible broken-image indicator, with or without fallback text, in an identifiable image, logo, icon or banner slot whose image is not explicitly required. Count each distinct failed slot once in formal coding.",
+        "Exclude and boundaries": "If the image or image subject is explicitly required and not displayed, use CF-01, even when a broken placeholder is visible. Do not apply VL-06 to that same omission. Exclude intentional placeholders, ambiguous blank regions, wrong rendered subjects (CF-02), visible clipping or collision (VO-06), and independently evidenced text legibility defects (VL-03). If the requirement basis is unclear, abstain.",
+        "Evidence required": "Identify the slot and visible broken-image indicator or unambiguous fallback. Check the original requirement to establish that the image is not explicitly required. Do not infer the underlying technical cause."
+      },
+      "trigger_ids": [
+        "GUI_002-C011",
+        "GUI_014-C001",
+        "GUI_016-C001",
+        "GUI_016-C002",
+        "GUI_016-C003",
+        "GUI_016-C004",
+        "GUI_020-C004",
+        "GUI_020-C005"
+      ]
+    }
+  ],
+  "rationale": "The 11 confirmed OTHER instances fall into three distinct visible patterns. Eight are failed-image placeholders. Two are requirement-specified layout arrangements that were not followed. One is a footer placed mid-page. Each pattern is proposed as a new category, and each needs independent held-out validation before adoption.",
+  "validation": [
+    {
+      "code": "VL-06",
+      "name": "Broken image placeholder",
+      "status": "ACCEPTED",
+      "reason": "Confirmed target and independent boundary evidence; no confirmed regression",
+      "target_agreements": [
+        "VAL2_005",
+        "VAL2_006",
+        "VAL2_013"
+      ],
+      "boundary_agreements": [
+        "VAL2_007",
+        "VAL2_008"
+      ],
+      "confirmed_regressions": [],
+      "control_agreements": [
+        "VAL2_003",
+        "VAL2_011"
+      ],
+      "distinct_target_boundary_requirements": true,
+      "target_requirement_ids": [
+        9,
+        28
+      ],
+      "boundary_requirement_ids": [
+        10
+      ],
+      "uncertain_cases": [
+        {
+          "gui_id": "VAL2_001",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_002",
+          "reason": "Evidence locations could not be aligned"
+        },
+        {
+          "gui_id": "VAL2_004",
+          "reason": "Evidence locations could not be aligned"
+        },
+        {
+          "gui_id": "VAL2_009",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_010",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_012",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_014",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_015",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_016",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_017",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_018",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_019",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_020",
+          "reason": "Evidence locations could not be aligned"
+        }
+      ]
+    },
+    {
+      "code": "CF-04",
+      "name": "Required layout arrangement not followed",
+      "status": "INCONCLUSIVE",
+      "reason": "Insufficient confirmed target evidence",
+      "target_agreements": [],
+      "boundary_agreements": [
+        "VAL2_006",
+        "VAL2_013",
+        "VAL2_019"
+      ],
+      "confirmed_regressions": [],
+      "control_agreements": [],
+      "distinct_target_boundary_requirements": false,
+      "target_requirement_ids": [],
+      "boundary_requirement_ids": [
+        9,
+        28,
+        49
+      ],
+      "uncertain_cases": [
+        {
+          "gui_id": "VAL2_001",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_002",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_003",
+          "reason": "Evidence locations could not be aligned"
+        },
+        {
+          "gui_id": "VAL2_004",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_005",
+          "reason": "Evidence locations could not be aligned"
+        },
+        {
+          "gui_id": "VAL2_007",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_008",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_009",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_010",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_011",
+          "reason": "Evidence locations could not be aligned"
+        },
+        {
+          "gui_id": "VAL2_012",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_014",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_015",
+          "reason": "Evidence locations could not be aligned"
+        },
+        {
+          "gui_id": "VAL2_016",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_017",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_018",
+          "reason": "Evidence locations could not be aligned"
+        },
+        {
+          "gui_id": "VAL2_020",
+          "reason": "Evidence locations could not be aligned"
+        }
+      ]
+    },
+    {
+      "code": "VO-07",
+      "name": "Misplaced page region",
+      "status": "INCONCLUSIVE",
+      "reason": "Insufficient confirmed target evidence",
+      "target_agreements": [],
+      "boundary_agreements": [],
+      "confirmed_regressions": [],
+      "control_agreements": [
+        "VAL2_019"
+      ],
+      "distinct_target_boundary_requirements": false,
+      "target_requirement_ids": [],
+      "boundary_requirement_ids": [],
+      "uncertain_cases": [
+        {
+          "gui_id": "VAL2_001",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_002",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_003",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_004",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_005",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_006",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_007",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_008",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_009",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_010",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_011",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_012",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_013",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_014",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_015",
+          "reason": "Evidence locations could not be aligned"
+        },
+        {
+          "gui_id": "VAL2_016",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_017",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_018",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        },
+        {
+          "gui_id": "VAL2_020",
+          "reason": "Independent judges disagreed or reported UNCLEAR"
+        }
+      ]
+    }
+  ],
+  "deferred_proposals": [
+    {
+      "proposal": {
+        "definition": "A page region is present with its required content, but its visible arrangement or position departs from the layout the requirement explicitly specifies, such as a sidebar, columns or a named placement.",
+        "dimension": "CF",
+        "evidence_required": "A quoted requirement that specifies the arrangement or position, and a screenshot showing the region rendered in a visibly different arrangement.",
+        "exclude": "Missing content (CF-01). Wrong values (CF-02). Misalignment against an inferable grid (VO-02). Layout choices the requirement leaves open.",
+        "include": "The requirement names a layout arrangement, for example 'in the left sidebar' or 'footer with columns', and the screenshot visibly shows a different arrangement. Examples: a full-width band instead of a sidebar, or footer groups stacked in one centered column instead of side-by-side columns.",
+        "name": "Required layout arrangement not followed",
+        "operation": "category",
+        "parent": "",
+        "reason": "Two confirmed OTHER instances show a section present with the correct content but not in the explicitly required layout. Existing content codes (CF-01, CF-02) and alignment codes (VO-02) do not cover this.",
+        "trigger_ids": [
+          "GUI_006-C020",
+          "GUI_008-C002"
+        ],
+        "reserved_code": "CF-04"
+      },
+      "status": "INCONCLUSIVE",
+      "reason": "Insufficient confirmed target evidence"
+    },
+    {
+      "proposal": {
+        "definition": "A conventional page landmark, such as a footer or copyright bar, appears at a position in the page flow that conflicts with its role, for example mid-page.",
+        "dimension": "VO",
+        "evidence_required": "The screenshot shows the landmark's position relative to the surrounding sections, and shows that no counterpart appears at its conventional position.",
+        "exclude": "Overlap or collision with another element (VO-06). Misalignment on a grid (VO-02). Arrangements the requirement explicitly specifies (see Required layout arrangement not followed).",
+        "include": "A footer or copyright bar visibly placed above or between body sections. A header-like element placed at the bottom of the page.",
+        "name": "Misplaced page region",
+        "operation": "category",
+        "parent": "",
+        "reason": "One confirmed OTHER instance shows a footer copyright bar between the hero and the About section. It is a distinct defect with no requirement basis, so it is kept separate from the requirement-driven layout pattern. It has a single trigger and needs held-out validation before adoption.",
+        "trigger_ids": [
+          "GUI_003-C002"
+        ],
+        "reserved_code": "VO-07"
+      },
+      "status": "INCONCLUSIVE",
+      "reason": "Insufficient confirmed target evidence"
+    }
+  ],
+  "decisions": [
+    {
+      "code": "VL-06",
+      "name": "Broken image placeholder",
+      "validation_status": "ACCEPTED",
+      "final_status": "ACCEPTED",
+      "reason": "Confirmed target and independent boundary evidence; no confirmed regression",
+      "overlap_status": "ACCEPTED",
+      "overlap_reason": "Both independent reviewers found the code distinct",
+      "overlap_evidence": [
+        {
+          "matching_code": "",
+          "reason": "DISTINCT. CF-01 includes absent images or image subjects only when explicitly required; the proposal excludes those cases and directs them to CF-01, establishing a mutually exclusive requirement-based boundary. VO-06 requires visible collision, occlusion, cropping, clipping, or overflow, which a broken-image indicator alone does not establish; the proposal also excludes those defects. VL-03 requires physically illegible or malformed text, not readable fallback text, and the proposal excludes independently evidenced text-legibility defects. Thus, a failed non-required image slot is not already covered merely because it displays a broken-image icon or fallback text.",
+          "status": "DISTINCT"
+        },
+        {
+          "matching_code": "",
+          "reason": "The proposed VL-06 (Broken image placeholder) captures a distinct visual rendering defect—a broken-image icon or fallback text in an image slot—that is not covered by any existing code in the baseline codebook. It explicitly establishes mutually exclusive boundaries with potential neighbors: CF-01 applies only when an image or subject is explicitly required by the prompt (and VL-06 explicitly defers to CF-01 in that case, restricting itself to non-required image slots), VO-06 covers non-text collision, clipping, or overflow rather than failed image rendering, VL-03 covers illegible or malformed text rather than broken non-text image assets, and CF-02 covers wrong rendered subjects rather than absent/broken asset placeholders.",
+          "status": "DISTINCT"
+        }
+      ]
+    },
+    {
+      "code": "CF-04",
+      "name": "Required layout arrangement not followed",
+      "validation_status": "INCONCLUSIVE",
+      "final_status": "INCONCLUSIVE",
+      "reason": "Insufficient confirmed target evidence",
+      "overlap_status": "INCONCLUSIVE",
+      "overlap_reason": "Overlap assessments disagree or remain uncertain",
+      "overlap_evidence": [
+        {
+          "matching_code": "",
+          "reason": "CF-02 potentially overlaps: its definition covers present non-interactive content conflicting with an explicit requirement 'constraint,' which could encompass required placement or arrangement. CF-04 likewise covers present content that violates an explicit layout constraint, but excludes only 'Wrong values (CF-02),' leaving that broader boundary unresolved. However, CF-02’s inclusion criteria concern incorrect information—dates, numbers, categories, image subjects, counts, currencies, or stated values—not expressly layout, so duplication is not demonstrable. CF-04 explicitly excludes inferable-grid misalignment (VO-02); a layout mismatch alone does not establish that defect.",
+          "status": "UNCLEAR"
+        },
+        {
+          "matching_code": "",
+          "reason": "DISTINCT. CF-04 targets explicit requirement violations regarding the spatial layout or placement of a present page region (such as rendering a requested sidebar as a full-width band or requested side-by-side columns as a single stacked column). It does not duplicate CF-01 (which applies only when required non-interactive content is absent), CF-02 (which covers incorrect informational values, dates, counts, categories, or image subjects in readable content rather than structural page layout), or VO-02 (which addresses internal misalignment against an inferable on-page grid or baseline rather than compliance with a named layout arrangement in the requirement).",
+          "status": "DISTINCT"
+        }
+      ]
+    },
+    {
+      "code": "VO-07",
+      "name": "Misplaced page region",
+      "validation_status": "INCONCLUSIVE",
+      "final_status": "INCONCLUSIVE",
+      "reason": "Insufficient confirmed target evidence",
+      "overlap_status": "ACCEPTED",
+      "overlap_reason": "Both independent reviewers found the code distinct",
+      "overlap_evidence": [
+        {
+          "matching_code": "",
+          "reason": "DISTINCT. The candidate addresses incorrect landmark order in page flow, which no existing rule directly covers. VO-02 requires a broken edge, baseline, row, column or grid relationship, and VO-06 requires visible collision, clipping or overflow; the candidate explicitly excludes both. VO-03 requires spatial or visual cues that falsely group items or obscure group boundaries, while VO-05 requires crowding or gaps that interrupt continuity. A clearly separated copyright bar between body sections can meet the candidate without meeting either criterion. Any additional grouping or spacing defect would need independent evidence; unconventional region order alone does not demonstrate duplicate coding.",
+          "status": "DISTINCT"
+        },
+        {
+          "matching_code": "",
+          "reason": "VO-07 captures a structural page-flow defect in which a conventional landmark such as a footer, copyright bar, or header appears in an anomalous vertical sequence (e.g., mid-page or at the bottom for a header) rather than its standard location. None of the baseline codes or the adopted VL-06 cover landmark ordering in page flow: VO-02 addresses grid or edge misalignment rather than vertical section sequence (and is explicitly excluded), VO-06 covers overlap or clipping (also explicitly excluded), VO-05 addresses excessive whitespace gaps or crowding rather than a misplaced content region, VO-03 covers spatial cues creating false item-level grouping, and VO-01 covers competing or undifferentiated focal hierarchy. Because a misplaced landmark in page flow would not be coded by any existing rule, VO-07 is distinct.",
+          "status": "DISTINCT"
+        }
+      ]
+    }
+  ],
+  "protocol": "Supplementary validation after inspection of first pilot results; frozen v0.1 baseline; at least one target-boundary pair from distinct requirements.",
+  "candidate_revisions": [
+    {
+      "code": "VL-06",
+      "before": {
+        "definition": "An image slot visibly fails to render and shows a browser broken-image icon, usually with fallback alt text, in place of the picture.",
+        "dimension": "VL",
+        "evidence_required": "The screenshot shows the broken-image icon or raw alt text in the image slot, and the slot's location. No inference about the cause of the failure is needed.",
+        "exclude": "Images that load but are blurry, cropped or clipped (VO-06). Alt text that is itself unreadable (VL-03). An explicitly required image subject that is entirely absent with no placeholder (CF-01). A wrong image subject (CF-02).",
+        "include": "A broken-image icon, with or without alt text, shown where an image, icon, logo or banner should appear. Applies whether or not the requirement explicitly asked for the image. Count one instance per failed image slot.",
+        "name": "Broken image placeholder",
+        "operation": "category",
+        "parent": "",
+        "reason": "Eight confirmed OTHER instances across four pages show the same visible defect, a failed image placeholder with alt text. No existing code covers it. CF-01 needs an explicit requirement, and VO-06 and VL-03 need clipping, overlap or illegibility.",
+        "trigger_ids": [
+          "GUI_002-C011",
+          "GUI_014-C001",
+          "GUI_016-C001",
+          "GUI_016-C002",
+          "GUI_016-C003",
+          "GUI_016-C004",
+          "GUI_020-C004",
+          "GUI_020-C005"
+        ],
+        "reserved_code": "VL-06"
+      },
+      "after": {
+        "definition": "A non-required image slot visibly displays a broken-image icon or unambiguous image fallback text instead of the intended picture.",
+        "dimension": "VL",
+        "evidence_required": "Identify the slot and visible broken-image indicator or unambiguous fallback. Check the original requirement to establish that the image is not explicitly required. Do not infer the underlying technical cause.",
+        "exclude": "If the image or image subject is explicitly required and not displayed, use CF-01, even when a broken placeholder is visible. Do not apply VL-06 to that same omission. Exclude intentional placeholders, ambiguous blank regions, wrong rendered subjects (CF-02), visible clipping or collision (VO-06), and independently evidenced text legibility defects (VL-03). If the requirement basis is unclear, abstain.",
+        "include": "A visible broken-image indicator, with or without fallback text, in an identifiable image, logo, icon or banner slot whose image is not explicitly required. Count each distinct failed slot once in formal coding.",
+        "name": "Broken image placeholder",
+        "operation": "category",
+        "parent": "",
+        "reason": "Eight confirmed OTHER instances across four pages show the same visible defect, a failed image placeholder with alt text. No existing code covers it. CF-01 needs an explicit requirement, and VO-06 and VL-03 need clipping, overlap or illegibility. Supplementary revision: restrict scope to non-required image slots to avoid overlap with the unchanged CF-01. Legacy trigger records are evidence leads, not a count of physical slots.",
+        "trigger_ids": [
+          "GUI_002-C011",
+          "GUI_014-C001",
+          "GUI_016-C001",
+          "GUI_016-C002",
+          "GUI_016-C003",
+          "GUI_016-C004",
+          "GUI_020-C004",
+          "GUI_020-C005"
+        ],
+        "reserved_code": "VL-06"
+      }
+    }
+  ],
+  "development_reused": true,
+  "baseline_sha256": "7793833df40c6f8b10e925381b4dd53f8197619e03d0fe94351a7579ec85919b",
+  "baseline_text_hash": "5652ffdf02574dcc6dc274b608952230960cc3756bd1c770a34bd56f7f5e758c",
+  "input_document_sha256": "f97377e9da77c6e8ebddff25b3d77cba38881bc96285daf3381f501050ad8a53",
+  "output_sha256": "8d2ecc8faac602b590883f24233ca08271e3cc35f67a6d8bdb6455b3f5b632c4"
+}

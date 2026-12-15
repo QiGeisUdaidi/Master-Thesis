@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="evaluation-meta">
+  <div><strong>Session {{ assignment.session_number }} / 3</strong><span>GUI {{ assignment.presentation_order }} / 15</span></div>
+  <div class="progress" aria-label="Session progress"><span style="width: {{ progress }}%"></span></div>
+</div>
+<form method="post" id="factor-rating-form" class="factor-evaluation-layout" data-require-scored-evidence="{{ 1 if require_evidence else 0 }}" novalidate>
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <section class="artifact-column">
+    <div class="requirement-block"><h1>GUI Requirement</h1><pre>{{ requirement }}</pre></div>
+    <div class="screenshot-heading"><h2>Full-page Screenshot</h2><button type="button" class="text-button" data-open-viewer>Click to enlarge</button></div>
+    <button type="button" class="screenshot-frame" data-open-viewer aria-label="Enlarge anonymous GUI screenshot">
+      <img src="{{ url_for('screenshot', gui_id=assignment.gui_id) }}" alt="Anonymous GUI under evaluation">
+    </button>
+  </section>
+
+  <section class="factor-column">
+    <header class="rating-heading factor-heading">
+      <div><h2>Factor ratings</h2><p>Answer every factor with 1–5, N/A where explicitly allowed, or Cannot assess.</p></div>
+    </header>
+    <p class="scope-note">{{ rubric.evaluation_inputs_and_scope }}</p>
+
+    {% for dimension in rubric.dimensions %}
+    {% set saved_dimension = dimension_results.get(dimension.id) %}
+    <details class="dimension-section" data-dimension="{{ dimension.id }}" {{ 'open' if loop.first }}>
+      <summary>
+        <span><b>{{ dimension.id }}</b> {{ dimension.name }}</span>
+        <span class="dimension-live-result" data-dimension-result>{{ saved_dimension.dimension_status|replace('_',' ')|title if saved_dimension else 'Not completed' }}{% if saved_dimension and saved_dimension.dimension_score is not none %} · {{ display_number(saved_dimension.dimension_score) }}{% elif saved_dimension and saved_dimension.provisional_mean is not none %} · provisional {{ display_number(saved_dimension.provisional_mean) }}{% endif %}</span>
+      </summary>
+      <div class="dimension-content">
+        <p class="core-question"><strong>Core question</strong>{{ dimension.core_question }}</p>
+        <details class="dimension-guidance"><summary>Scope and important boundaries</summary>
+          <p><strong>Evaluation scope:</strong> {{ dimension.evaluation_scope }}</p>
+          {% if dimension.supporting_checks %}<p><strong>Supporting checks</strong></p><ul>{% for item in dimension.supporting_checks %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+          {% if dimension.important_boundaries %}<p><strong>Important boundaries</strong></p><ul>{% for item in dimension.important_boundaries %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+          {% if dimension.special_rules %}<p><strong>Special rules</strong></p><ul>{% for item in dimension.special_rules %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+        </details>
+
+        {% if dimension.dimension_na_allowed %}
+        <div class="dimension-na-control">
+          <label><input type="checkbox" name="{{ dimension.id }}_dimension_status" value="not_applicable" data-dimension-na {{ 'checked' if saved_dimension and saved_dimension.dimension_status == 'not_applicable' }}> Mark the entire {{ dimension.id }} dimension N/A</label>
+          <p>{{ dimension.dimension_na_rule }}</p>
+          <label>N/A reason<textarea name="{{ dimension.id }}_dimension_reason" rows="2" maxlength="1000" data-dimension-na-reason>{{ saved_dimension.status_reason if saved_dimension and saved_dimension.dimension_status == 'not_applicable' else '' }}</textarea></label>
+        </div>
+        {% endif %}
+
+        <div class="factor-list" data-factor-list>
+        {% for factor in dimension.factors %}
+        {% set saved = factor_ratings.get(factor.id) %}
+        <article class="factor-card" data-factor="{{ factor.id }}">
+          <div class="factor-title"><div><span>{{ factor.id|replace('_','.') }}</span><h3>{{ factor.name }}</h3></div></div>
+          <p class="factor-description">{{ factor.description }}</p>
+          {% if factor.not_applicable_rule %}<p class="factor-rule"><strong>N/A rule:</strong> {{ factor.not_applicable_rule }}</p>{% endif %}
+          <fieldset class="factor-choices"><legend>Rating status for {{ factor.name }}</legend>
+            {% for score in range(1, 6) %}<label><input type="radio" name="{{ factor.id }}_choice" value="score_{{ score }}" {{ 'checked' if saved and saved.factor_status == 'scored' and saved.factor_score == score }} required><span>{{ score }}</span></label>{% endfor %}
+            {% if factor.not_applicable_allowed %}<label class="state-choice"><input type="radio" name="{{ factor.id }}_choice" value="not_applicable" {{ 'checked' if saved and saved.factor_status == 'not_applicable' }} required><span>N/A</span></label>{% endif %}
+            <label class="state-choice"><input type="radio" name="{{ factor.id }}_choice" value="cannot_assess" {{ 'checked' if saved and saved.factor_status == 'cannot_assess' }} required><span>Cannot assess</span></label>
+          </fieldset>
+          <div class="factor-inputs">
+            <label>Evidence{% if require_evidence %} <span aria-hidden="true">*</span>{% else %} <small>optional for 1–5</small>{% endif %}<textarea name="{{ factor.id }}_evidence" rows="2" maxlength="1000" data-evidence>{{ saved.factor_evidence if saved else '' }}</textarea></label>
+            <label class="status-reason">Reason for N/A / Cannot assess<textarea name="{{ factor.id }}_reason" rows="2" maxlength="1000" data-status-reason>{{ saved.status_reason if saved else '' }}</textarea></label>
+          </div>
+          <details class="factor-rubric"><summary>View this factor’s 1–5 rubric</summary>
+            <table><thead><tr><th>Score</th><th>Performance descriptor</th></tr></thead><tbody>{% for score, descriptor in factor.rubric.items() %}<tr><td>{{ score }}</td><td>{{ descriptor }}</td></tr>{% endfor %}</tbody></table>
+          </details>
+        </article>
+        {% endfor %}
+        </div>
+      </div>
+    </details>
+    {% endfor %}
+
+    <section class="overall-preview" aria-live="polite"><strong>Overall result</strong><span data-overall-result>{% if summary %}{{ summary.overall_status|replace('_',' ')|title }}{% if summary.overall_score is not none %} · {{ display_number(summary.overall_score) }}{% elif summary.provisional_overall_mean is not none %} · provisional {{ display_number(summary.provisional_overall_mean) }}{% endif %}{% else %}Complete all factors to calculate{% endif %}</span></section>
+    <label class="comment-label">Optional Comment<textarea name="comment" maxlength="1000" rows="4" placeholder="Share concise whole-page observations…">{{ summary.comment if summary else '' }}</textarea><small class="counter"><span data-comment-count>0</span> / 1000</small></label>
+    <div class="form-actions">
+      {% if assignment.presentation_order > 1 %}<a class="secondary" href="{{ url_for('evaluate', session_number=assignment.session_number, position=assignment.presentation_order - 1) }}">Previous</a>{% else %}<span></span>{% endif %}
+      <button class="primary" type="submit">{{ 'Save & review' if assignment.presentation_order == 15 else 'Save & next' }}</button>
+    </div>
+    <p class="save-note" aria-live="polite">All 20 factors need a valid state. N/A and Cannot assess require a reason.</p>
+  </section>
+
+  <aside class="general-scale-panel" aria-label="General five-point scale">
+    <h2>General five-point scale</h2>
+    <p>Use this shared boundary together with each factor-specific rubric.</p>
+    <div class="scale-table-wrap"><table><thead><tr><th>Score</th><th>Meaning</th><th>General boundary</th></tr></thead><tbody>{% for row in rubric.general_scale %}<tr><td>{{ row.score }}</td><td>{{ row.meaning }}</td><td>{{ row.boundary }}</td></tr>{% endfor %}</tbody></table></div>
+    <p class="scale-warning">This table does not replace the factor-specific rubric.</p>
+  </aside>
+</form>
+<dialog id="image-dialog" class="image-dialog"><div class="dialog-head"><h2>Anonymous GUI</h2><button type="button" data-close-dialog aria-label="Close">×</button></div><div class="image-scroll"><img src="{{ url_for('screenshot', gui_id=assignment.gui_id) }}" alt="Enlarged anonymous GUI under evaluation"></div></dialog>
+{% endblock %}

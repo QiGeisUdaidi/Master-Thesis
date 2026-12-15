@@ -1,0 +1,35 @@
+I want to build a JanSport e-commerce website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for browsing JanSport backpacks and bags.
+
+The Homepage has a main navigation menu at the top with the primary category labels “New”, “Backpacks”, “Bags”, and “Best Sellers”. The header also includes a search function, an account login link, and a shopping cart icon.
+
+Below the navigation, the Homepage displays a promotional banner announcing free shipping on U.S. orders over $50.
+
+The Homepage should introduce JanSport’s featured products through a clean product grid. Each product card should include:
+
+• Product imagery
+
+• Product name
+
+• Price
+
+• Color swatches
+
+• An “Add to cart” button
+
+The Homepage should clearly present:
+
+• Featured JanSport backpacks and bags for browsing
+
+• Navigation labels for “New”, “Backpacks”, “Bags”, and “Best Sellers”
+
+• A prominent free-shipping promotion
+
+• Product cards highlighting popular styles such as “SuperBreak Plus”, “Big Student”, “Right Pack”, and “Half Pint Mini Backpack”
+
+• A visual overview of product features including laptop sleeves, water bottle pockets, internal organization, padded shoulder straps, and different backpack sizes
+
+The Homepage footer should provide consistent informational navigation, including a “Customer Services” section with a “Warranty” label.
+
+The Homepage serves as the central overview of JanSport’s e-commerce offerings and presents products, promotions, shopping tools, and essential site navigation within a single-page interface.

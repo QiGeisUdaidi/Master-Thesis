@@ -1,0 +1,5 @@
+﻿evaluator_id,education_level,major_field,design_experience,consent,rating_count,legacy_rating_count,created_at,updated_at
+E001,Master's,computer science,Less than 1 year,1,0,45,2026-09-08T15:40:51+00:00,2026-09-08T15:40:51+00:00
+E002,Master's,1111,None,1,0,15,2026-09-10T21:02:00+00:00,2026-09-10T21:02:00+00:00
+E003,Master's,computer science,Less than 1 year,1,0,15,2026-09-18T12:30:57+00:00,2026-09-18T12:30:57+00:00
+E004,Master's,computer science,Less than 1 year,1,0,1,2026-09-25T13:39:52+00:00,2026-09-25T13:39:52+00:00

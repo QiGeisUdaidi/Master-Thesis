@@ -1,0 +1,23 @@
+I want to build an AnimeGameVerse website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of the anime gaming content platform.
+
+The Homepage has a header with the AnimeGameVerse logo and a main navigation menu displaying HOME, NEWS, GUIDES, and EVENTS.
+
+The Homepage should begin with a hero section featuring the headline “Discover the Magical World of Anime Gaming” and an “Explore Now” button.
+
+The Homepage should clearly present:
+
+• A Featured Contents grid with content cards that include images and titles.
+
+• A Latest Articles section with one main featured article, smaller article previews, and an “All Content” button.
+
+• A More Categories section displayed as a tag cloud featuring different topics.
+
+• An Upcoming Releases section with guide cards and an “All Content” button.
+
+• A Popular Events section with event cards arranged in a grid layout.
+
+The Homepage should include a footer with social media links and navigation columns for the site’s main sections.
+
+The Homepage serves as the central overview of AnimeGameVerse and presents featured content, latest articles, categories, upcoming releases, and popular events within a single-page interface.

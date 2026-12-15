@@ -1,0 +1,31 @@
+I want to build a Balancing Birth to Baby website for childbirth education and doula services in the Waterloo Region.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of the organization’s classes, events, doula services, birth coaching, shop, and educational resources.
+
+The Homepage has a main navigation menu at the top with the labels Classes & Events, Doula, Birth Coaching, Shop, About, Blog, and a shopping cart icon. The navigation labels and cart icon should be clearly visible in the header.
+
+The hero section should prominently display the message:
+
+“Everything is about to change... And, we're here to help!”
+
+The Homepage should introduce Balancing Birth to Baby as a supportive resource for families seeking childbirth education, doula services, and birth coaching in the Waterloo Region.
+
+The Homepage should clearly present:
+
+• An About section with a “LEARN MORE ABOUT US” call-to-action button and content introducing the organization’s mission, history, and approach to family support.
+
+• A “CLASSES” section showcasing childbirth education and upcoming classes and events. Include information about prenatal classes and related offerings such as Natural Pain Management and Baby + Me Yoga. Display class details with registration-oriented buttons and a “SEE FULL CALENDAR” button.
+
+• A “DOULA SERVICES” section explaining the organization’s doula support and shared-care team model, with a “LEARN MORE” button and prominent “BOOK A FREE CONSULTATION” call-to-action buttons.
+
+• A “COACHING” section introducing birth coaching services with a “LEARN MORE” button.
+
+• An upcoming classes area with class cards or listings that include available class information, locations, dates where provided, and buttons labeled “REGISTER” or “SEE DETAILS.”
+
+• A featured blog section displaying recent or featured articles with article titles, excerpts, author names, publication dates, and featured images. Each article should have a “READ MORE” link or button.
+
+• Additional lower-page call-to-action areas with the labels “LEARN HOW OUR CLASSES & EVENTS” and “LEARN ABOUT OUR DOULA SERVICES.”
+
+The Homepage should include a footer with organized link groups for Services, Resources, Legal, and Social. The Services group should include Doula and Classes; Resources should include Blog and Careers; Legal should include Privacy Policy, Refund Policy, and Terms & Conditions; and Social should include Facebook, Instagram, and Twitter.
+
+The Homepage serves as the central overview of Balancing Birth to Baby and presents its childbirth classes, upcoming events, doula services, birth coaching, featured content, and support resources within a single-page interface.

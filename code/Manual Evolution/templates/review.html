@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="review-page factor-review-page">
+  <div class="review-head"><div><h1>Session {{ session_number }} Review</h1><p>Review factor responses and calculated dimension results before permanently locking this session.</p></div><strong>{{ ratings|length }} / 15 completed</strong></div>
+  <div class="review-list">
+    {% for item in assignments %}
+    {% set summary = ratings.get(item.gui_id) %}
+    {% set item_dimensions = dimensions.get(item.gui_id, {}) %}
+    <article class="review-row factor-review-row">
+      <span class="row-index">{{ item.presentation_order }}</span>
+      <div class="review-identity"><strong>{{ item.gui_id }}</strong><small>{{ 'All 20 factors answered' if summary else 'Rating incomplete' }}</small></div>
+      <div class="review-dimensions" aria-label="Dimension results for {{ item.gui_id }}">
+        {% for dimension in rubric.dimensions %}{% set result = item_dimensions.get(dimension.id) %}<span class="dimension-chip {{ result.dimension_status if result else 'missing' }}"><b>{{ dimension.id }}</b> {{ result.dimension_status|replace('_',' ') if result else 'not answered' }}{% if result and result.dimension_score is not none %} · {{ display_number(result.dimension_score) }}{% elif result and result.provisional_mean is not none %} · provisional {{ display_number(result.provisional_mean) }}{% endif %}</span>{% endfor %}
+      </div>
+      <div class="review-overall"><span class="status {{ 'done' if summary }}">{{ summary.overall_status|replace('_',' ')|title if summary else 'Incomplete' }}</span>{% if summary and summary.overall_score is not none %}<small>Overall {{ display_number(summary.overall_score) }}</small>{% elif summary and summary.provisional_overall_mean is not none %}<small>Provisional {{ display_number(summary.provisional_overall_mean) }}</small>{% endif %}</div>
+      <a class="text-button" href="{{ url_for('evaluate', session_number=session_number, position=item.presentation_order) }}">{{ 'Edit' if summary else 'Rate' }}</a>
+    </article>
+    {% endfor %}
+  </div>
+  <div class="review-actions"><a class="secondary" href="{{ url_for('evaluate', session_number=session_number, position=15) }}">Back to session</a><button type="button" class="primary" data-open-complete {{ 'disabled' if not complete }}>Complete Session</button></div>
+</section>
+<dialog id="complete-dialog"><form method="post" action="{{ url_for('complete_session', session_number=session_number) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><input type="hidden" name="confirm" value="yes"><div class="warning-icon">!</div><h2>Complete Session {{ session_number }}?</h2><p>This action is permanent. After confirmation, every factor rating, evidence field, reason, comment, and calculated result in this session will be locked.</p><div class="dialog-actions"><button type="button" class="secondary" data-close-dialog>Cancel</button><button class="danger" type="submit">Yes, complete and lock</button></div></form></dialog>
+{% endblock %}

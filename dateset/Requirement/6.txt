@@ -1,0 +1,35 @@
+I want to build an Abilities Expo website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for presenting disability community expos, upcoming events, community resources, marketplace information, and contact information.
+
+The Homepage has a navigation menu at the top with the main sections Expos, Community, Marketplace, and Contact.
+
+The Homepage should introduce Abilities Expo and highlight opportunities for people with disabilities, families, caregivers, professionals, and community members to discover products, services, resources, and events.
+
+The Homepage should clearly present:
+
+• An "Explore solutions at Abilities Expo" section highlighting upcoming disability community expos across the United States.
+
+• Seven upcoming expo cities for 2026, including Los Angeles, New York Metro, Chicago, Houston, Phoenix, Orlando, and Dallas.
+
+• Individual city cards displaying the city name, event dates, and venue information.
+
+• Featured event information that makes upcoming expos easy to discover and compare.
+
+• Information about expo activities such as speakers, exhibitors, show features, services, event programs, and agendas.
+
+• Community-related content highlighting topics such as Adaptive Sports, Assistive Tech, Community Heroes, Inclusive Recreation, Parents & Caregivers, and Current Events.
+
+• A news and stories section presenting recent community articles with images, titles, and short descriptions.
+
+• Marketplace information featuring products, technologies, and solutions relevant to the disability community.
+
+• Contact information for Abilities Expo staff and departments.
+
+• A promotional section highlighting the next upcoming expo.
+
+• Featured or popular products relevant to expo visitors and the disability community.
+
+• Consistent Abilities Expo branding with an inclusive, welcoming, accessible, and community-focused visual style.
+
+The Homepage serves as the central overview of Abilities Expo and presents upcoming expos, community resources, marketplace content, event information, and contact information within a single-page interface.

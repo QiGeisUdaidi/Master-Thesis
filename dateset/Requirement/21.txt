@@ -1,0 +1,31 @@
+I want to build a Comic Book Roundup website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview for discovering new comics, reviews, trades, highly rated issues, and popular publishers.
+
+The Homepage has a main navigation bar at the top with the labels "THIS WEEK'S REVIEWS", "TOP COMICS", "TRADES", and "PUBLISHERS". The "PUBLISHERS" control may be presented as a visually styled menu element.
+
+The Homepage should introduce the Comic Book Roundup platform as a centralized place for aggregated critic reviews and comic book discovery.
+
+The Homepage should clearly present:
+
+• A "New Comics" section featuring comic cover images, titles, and aggregated critic ratings out of 10.
+
+• A "Recently Reviewed Comics" section with comic cover images, titles, and aggregated critic ratings out of 10.
+
+• A "New Trades" section featuring collected volumes and trade paperbacks with their covers, titles, aggregated ratings, and available review or issue-count details.
+
+• A "Highest Rated Current Issues" section highlighting current issues with their cover images, titles, and aggregated critic ratings.
+
+• A "Recent First Issues" section featuring recently released first issues with their cover images, titles, and aggregated critic ratings.
+
+• A "Most Pulled Current Issues" section highlighting popular current issues with their cover images, titles, and aggregated critic ratings.
+
+• A publisher overview area displaying recognizable publisher names and logos, including Marvel, DC, Dark Horse, IDW, Image, Boom!, Dynamite, Titan Books, Oni Press, Valiant, Zenescope, and Top Shelf Productions.
+
+• A featured trades overview with sections labeled "Top Recent Trades", "Marvel - New Trades", "DC - New Trades", "Image - New Trades", and "Boom! - New Trades".
+
+Each comic and trade card should use a consistent visual layout with cover artwork, title, aggregated rating, and relevant review or issue information where available. Use a clean, content-focused comic review design with clear section headings, card grids, and strong visual hierarchy.
+
+The Homepage should include a footer with the labels "Home", "About Us", "Privacy Policy", and "Sitemap".
+
+The Homepage serves as the central overview of Comic Book Roundup and presents comic reviews, current issues, trades, ratings, and publisher information within a single-page interface.

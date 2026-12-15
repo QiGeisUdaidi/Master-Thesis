@@ -1,0 +1,49 @@
+I want to build an AFL (Australian Football League) website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for presenting AFL news, matches, statistics, clubs, video highlights, fantasy content, and league information.
+
+The Homepage has a main navigation bar at the top with the sections Latest, Matches, Stats, and Draft.
+
+Above the main navigation, the Homepage should display a horizontal row of all 18 AFL club logos, providing strong visual representation of the league’s teams.
+
+The Homepage should introduce the AFL and highlight current league content, upcoming matches, team information, statistics, and featured media.
+
+The Homepage should clearly present:
+
+• Quick access sections for AFL Play, AFLW, VFL/VFLW, and PLAY AFL.
+
+• A featured news section presenting recent AFL stories with headline text, featured images, and short descriptions.
+
+• News content covering topics such as player injuries, team updates, match previews, fantasy analysis, and league developments.
+
+• Featured video highlights with video thumbnails, titles, and supporting information.
+
+• Upcoming match information showing participating teams, match dates, times, and venues.
+
+• Countdown timers highlighting important upcoming AFL matches or events.
+
+• A fixture preview section presenting selected matches from the Toyota AFL Premiership Season.
+
+• A ladder overview showing team rankings and important season information such as position, played matches, points, percentage, wins, losses, and recent form.
+
+• A statistics section highlighting 2026 Season Leaders and top AFL players across major statistical categories.
+
+• Featured player comparison content presenting head-to-head player statistics in visually structured cards.
+
+• Record-holder information and notable AFL statistics, including historic league achievements.
+
+• Fantasy league previews and player-related fantasy content organized by club.
+
+• Club-related content representing all 18 AFL teams.
+
+• Featured team content with club logos, team imagery, news highlights, and selected player information.
+
+• A player showcase displaying player photos, names, jersey numbers, and playing positions.
+
+• Content categories such as News, Videos, Podcasts, Photos, and From The Vault.
+
+• Footer information including About AFL, Play AFL, Coach AFL, Schools AFL, Umpire AFL, AFL Membership, Terms and Conditions, and Privacy Policy.
+
+• Consistent AFL branding with a professional, energetic, sports-focused, and match-day-oriented visual style.
+
+The Homepage serves as the central overview of the AFL and presents league news, matches, statistics, clubs, players, videos, fantasy content, and competition information within a single-page interface.

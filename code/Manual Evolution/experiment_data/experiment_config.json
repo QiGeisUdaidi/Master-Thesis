@@ -1,0 +1,12 @@
+{
+  "random_seed": 42,
+  "requirements": 15,
+  "models": 10,
+  "guis": 150,
+  "evaluators": 10,
+  "ratings": 450,
+  "sessions_per_evaluator": 3,
+  "guis_per_session": 15,
+  "assignment_algorithm": "rotating-3-regular-bipartite-v1",
+  "assignment_sha256": "5d2594b9f695206b5715ba05f64005cdbfd2b1f88aee332ffb0e75296e537df8"
+}

@@ -1,0 +1,17 @@
+{
+  "batch_id": "msgbatch_01SpJ1pKMdT1a6HpWDQUMcwe",
+  "submission_status": "accepted",
+  "request_keys": [
+    "1a1819032a0d4bbdb7c21f54adc4f1725d9646994dbd533871335f078284ce14",
+    "68de624ea08d56758a1e13bdb2e45dfdf912ac8026fc7511f9ddb1f608122f1e",
+    "36bd543736f2f43ebe744fbe3e9b2c41cdeb5441ec9199fd2b6c8d4020bb499c",
+    "d270ea5e974d34aa96f8e04d8fbd1dcea57badce77a7023b80b2cef26d0dd19d",
+    "93185f99a988ee1b3020613dc9032b28a659e65a079d9d5f563f911fddb668bb",
+    "230b62b529fe350069156e5c9c3ab63786f733ba63dfd09045ed41af023db3cd",
+    "94c257ea505bdeb50b0999ff31c678020778d4d0fb1bdfc8a2a40301c8a47b8c"
+  ],
+  "submitted_at": "2026-11-21T00:39:18",
+  "submitted_epoch": 1795192758.2907734,
+  "api_mode": "anthropic_batch",
+  "completed_epoch": 1795192885.5052407
+}

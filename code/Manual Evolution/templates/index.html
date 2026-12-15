@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="welcome-layout">
+  <div class="welcome-copy">
+    <h1>Evaluate interfaces with care.</h1>
+    <p>Your independent ratings support research into generated user interfaces. Model identities and other evaluators’ responses remain hidden.</p>
+    <ol class="steps"><li>Complete your evaluator information</li><li>Rate 15 interfaces in each of three sessions</li><li>Review and lock each session</li></ol>
+  </div>
+  <div class="auth-panel">
+    <div class="tab-list" role="tablist">
+      <button type="button" class="tab-button {{ '' if login_open else 'active' }}" data-tab="new">New evaluator</button>
+      <button type="button" class="tab-button {{ 'active' if login_open else '' }}" data-tab="returning">Returning evaluator</button>
+    </div>
+    <section class="tab-panel {{ '' if login_open else 'active' }}" data-panel="new">
+      <h2>Evaluator Information</h2>
+      <p class="muted">All fields are required. Your study account is created automatically.</p>
+      <form method="post" action="{{ url_for('register') }}" class="form-grid">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <label>Full Name<input name="full_name" value="{{ form.full_name if form else '' }}" required autocomplete="name"></label>
+        <label>Education Level<select name="education_level" required><option value="">Select level</option><option>Bachelor's</option><option>Master's</option><option>Doctorate</option><option>Other</option></select></label>
+        <label>Major / Field<input name="major_field" value="{{ form.major_field if form else '' }}" required></label>
+        <label>GUI / Web / UI Design Experience<select name="design_experience" required><option value="">Select experience</option><option>None</option><option>Less than 1 year</option><option>1–3 years</option><option>3–5 years</option><option>More than 5 years</option></select></label>
+        <label>4-digit PIN<input name="pin" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="new-password"></label>
+        <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I have read the study information and consent to participate.</span></label>
+        <button class="primary wide" type="submit">Continue</button>
+      </form>
+    </section>
+    <section class="tab-panel {{ 'active' if login_open else '' }}" data-panel="returning">
+      <h2>Welcome back</h2><p class="muted">Resume from your next unfinished interface.</p>
+      <form method="post" action="{{ url_for('login') }}" class="form-grid compact">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <label>Full Name<input name="full_name" value="{{ login_name or '' }}" required autocomplete="name"></label>
+        <label>4-digit PIN<input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required autocomplete="current-password"></label>
+        <button class="primary wide" type="submit">Log in and resume</button>
+      </form>
+    </section>
+  </div>
+</section>
+{% endblock %}

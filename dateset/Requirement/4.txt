@@ -1,0 +1,35 @@
+I want to build an American Academy of Pediatrics (AAP) website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for presenting pediatric policy information, professional education, career resources, clinical resources, practice management support, and information for pediatric professionals and families.
+
+The Homepage has a comprehensive navigation menu at the top with the main sections AAP Home, Policy, Advocacy, PediaLink, Patient Care, Practice Management, Get Involved, and Healthy Children.
+
+The Homepage should introduce the American Academy of Pediatrics and provide an overview of its major resources, educational opportunities, professional services, and pediatric healthcare information.
+
+The Homepage should clearly present:
+
+• A "What's New at the AAP" section highlighting recent policy statements, pediatric health updates, vaccine information, and other important AAP announcements.
+
+• A "Learning Opportunities" section presenting online courses, educational programs, professional development opportunities, conferences, and other learning resources, with a prominent "See More Ways to Learn" button.
+
+• Information about PediaLink and AAP educational resources for pediatricians, healthcare providers, trainees, medical students, and other professionals.
+
+• A "Career Resources" section featuring pediatric job opportunities, career guidance, professional development resources, and support for different stages of a pediatric career, with a "See More Career Resources" button.
+
+• Practice management resources for pediatric professionals, including information related to running and managing pediatric practices.
+
+• Patient care and clinical resources supporting pediatric healthcare professionals.
+
+• Advocacy and policy information related to child health and pediatric medicine.
+
+• Information about opportunities to get involved with the American Academy of Pediatrics through membership, professional communities, programs, and activities.
+
+• Healthy Children resources designed to provide pediatric health information for parents and families.
+
+• Access to trusted pediatric publications, educational products, courses, and professional resources associated with shopAAP.
+
+• Header options for shopAAP, Create Account, and Login.
+
+• American Academy of Pediatrics branding and a consistent professional healthcare organization visual style.
+
+The Homepage serves as the central overview of the American Academy of Pediatrics and presents its policy, education, career, clinical, practice management, advocacy, membership, and family health resources within a single-page interface.

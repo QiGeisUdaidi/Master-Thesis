@@ -1,0 +1,27 @@
+I want to build a Colorado Public Radio website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of CPR’s news, radio stations, music programming, podcasts, events, and community coverage.
+
+The Homepage has a main navigation menu at the top with NEWS, CLASSICAL, INDIE 102.3, KRCC, OPEN AIR, and LISTEN LIVE. The header also includes the Colorado Public Radio logo, a search function, and a DONATE button.
+
+The Homepage should introduce Colorado Public Radio through a prominent featured news area with breaking news stories displayed as image cards with headlines, including coverage of state politics, climate issues, local events, and community news.
+
+The Homepage should clearly present:
+
+• Live streaming options for different radio stations, including CPR programming, indie 102.3, KRCC 91.5, Classical, and OpenAir.
+
+• A featured news feed with article images, headlines, brief summaries, category labels, publish information, and bylines.
+
+• A “Latest Podcasts and Shows” section featuring programs such as “Colorado Matters,” “Colorado Today,” “Purplish,” “Morning Edition,” and “Fresh Air,” with show artwork and a visible “SEE PROGRAMS & SHOWS” button.
+
+• A music and culture area highlighting indie 102.3, Colorado’s independent music scene, the Local 303 initiative, “Indie Insiders,” upcoming concerts, and local artist content in a “Watch & Listen” section.
+
+• A Southern Colorado and regional coverage area featuring KRCC stories about Colorado Springs Utilities, city council meetings, U.S. Census updates, and other regional issues, along with the prompt “What stories do you want to know more about in Southern Colorado?”
+
+• Upcoming events and community programming.
+
+• Newsletter signup areas, including a “Sign Up For Our Newsletter” section.
+
+The Homepage should use consistent Colorado Public Radio branding and provide a footer with CPR radio station information, newsletter content, upcoming events, and links to the organization’s various programming areas.
+
+The Homepage serves as the central overview of Colorado Public Radio and presents news content, live radio listening options, podcasts, shows, music programming, regional coverage, events, and community resources within a single-page interface.

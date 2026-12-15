@@ -1,0 +1,21 @@
+I want to build a Chauffeur Driven industry magazine website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for industry news, features, events, and specialized content.
+
+The Homepage has a main navigation menu at the top with Home, News & Features, Industry Calendar, Shows & Events, Affiliate Central, Advertise, and Contact.
+
+The Homepage should introduce the Chauffeur Driven publication through a rotating featured content slider showcasing cover stories and important industry articles. Featured content may include stories such as “Cover Story: Buffalo Limousine Honors Legacy While in the Fast Lane of Change” and “Cover Story: TESCO's Commitment to Elevating the Customer Experience.”
+
+The Homepage should clearly present:
+
+• An “On the Wire” section listing the latest industry news articles with publication dates.
+
+• Content category cards for Safety, HR Coach, Technology, and Finance.
+
+• A visual overview of News & Features topics, including Industry News, Association Updates, Benchmark & Best Practices, Cover Stories, Finance, HR Coach, Profiles, Safety, Shows, Technology, Tips & Advice, and Trending.
+
+• A visible Industry Calendar area highlighting industry events such as ABA Marketplace and TMCA Convention.
+
+• A consistent magazine-style layout with prominent headlines, featured imagery, article thumbnails, publication dates, and clear section headings.
+
+The Homepage serves as the central overview of Chauffeur Driven’s industry news, company profiles, safety information, technology coverage, finance and human resources advice, and events within a single-page interface.

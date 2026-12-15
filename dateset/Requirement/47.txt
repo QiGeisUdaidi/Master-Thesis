@@ -1,0 +1,68 @@
+I want to build a Notre Dame of Maryland University website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview of the university, its academic opportunities, admissions resources, student experience, financial aid, athletics, alumni engagement, news, events, giving, and community programs.
+
+The Homepage has a prominent main navigation menu at the top with:
+
+- About Us
+- Admissions
+- Financial Aid
+- Academics
+- Student Life
+- Athletics
+- Giving
+- Alumni
+- News and Events
+- Community
+
+The top-right area includes quick action buttons labeled:
+
+- Request Info
+- Visit Campus
+- Apply Now
+- Give
+
+The Homepage should prominently introduce Notre Dame of Maryland University with a welcoming university overview and clear calls to explore academic programs, admissions pathways, financial aid, campus life, and community initiatives.
+
+The Homepage should clearly present:
+
+- An Academics overview featuring “A COLLEGE FOR EVERY STAGE” with the program levels:
+  - Undergraduate Studies
+  - College of Adult Undergraduate Studies (CAUS)
+  - College of Graduate & Professional Studies
+  - College of Post Baccalaureate Studies
+- An academic schools overview featuring:
+  - School of Arts, Sciences & Business
+  - School of Education
+  - School of Nursing
+  - School of Pharmacy
+  - School of Integrative Health
+- An Admissions overview highlighting “THE BEST YOU,” a prominent “FIND A PROGRAM” call to action, and pathways such as Undergraduate Studies, Direct Entry Nursing, Transfer Requirements, Scholarships, and Meet the Counselors.
+- An undergraduate opportunities section featuring “PURSUE YOUR GOALS” with:
+  - Majors & Minors
+  - Pre-Professional Program
+  - Morrissy Honors Program
+- A student stories area titled “NDMU PERSPECTIVES,” featuring:
+  - Becoming My Best Self
+  - Opportunities to Explore
+  - Growth & Leadership
+- A Financial Aid overview highlighting that “99% of students receive some type of financial aid,” along with “Best Value Schools,” average net tuition information, “The NDMU Promise,” and the four types of aid:
+  - Scholarships
+  - Grants
+  - Loans
+  - Federal Work-Study
+- A Student Life overview centered on “YOUR EXPERIENCE” and “YOUR SUPPORT SYSTEM,” featuring clubs and activities, campus technology, living on campus, service learning, student handbook resources, accessibility, counseling services, health services, community standards, and campus ministry.
+- A Leadership Opportunities feature highlighting student government, leadership positions, and campus jobs.
+- A Community overview featuring:
+  - Learning & Leadership Institutes, including the Renaissance Institute and Women’s Leadership Institute of Baltimore
+  - Summer Camps for ages 3–14
+  - A Child’s Place early learning center
+  - Community Rentals and Conference Services
+  - Natural Care Center holistic health services
+  - Schedule a Visit Day and private guided campus tours
+- A resource area with links or visual callouts for International Students, Financial Aid, and Tuition & Fees.
+- A consistent set of prominent calls to action for “Request Info,” “Visit Campus,” “Apply Now,” and “Give.”
+
+The Homepage footer should provide consistent navigation and include a “Home” link, along with student portal and campus resource labels such as Canvas, Gator Hub, Email, Library Resources, and Bookstore.
+
+The Homepage serves as the central overview of Notre Dame of Maryland University and presents its academic programs, admissions opportunities, financial aid resources, student experience, community initiatives, and key actions within a single-page interface.

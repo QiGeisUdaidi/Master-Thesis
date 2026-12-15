@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-10-28T04:54:21.1724959+08:00",
+  "source": "C:\\Users\\14348\\Desktop\\Manual Evolution",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "02F16324448E1A2B1AC278859FAC0524AD1C5DBAD431C59BAEA277DE619128D9",
+      "bytes": 91
+    },
+    {
+      "path": "config.py",
+      "sha256": "3C8F0D2744A1AC81DF161CA5FEA693BDD05AEF51DB0102A7A6CF902E2427C70D",
+      "bytes": 1565
+    },
+    {
+      "path": "human_evaluation.db",
+      "sha256": "AB6C1F36942F1B92289DB16F59972432AF815F89E8062E32952A67371F649E8D",
+      "bytes": 110592
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "35FDE835D2CDF4CCBFB67738C7E5D2F8829FD441D3CBCB34B1F4C948A0A11CD4",
+      "bytes": 13
+    },
+    {
+      "path": "experiment_data\\assignments.csv",
+      "sha256": "5D2594B9F695206B5715BA05F64005CDBFD2B1F88AEE332FFB0E75296E537DF8",
+      "bytes": 9523
+    },
+    {
+      "path": "experiment_data\\experiment_config.json",
+      "sha256": "0C771CB744F29C9F26F63A27E8F5FCEF7C2B6EF5563E99264BFD997B6BB39D1C",
+      "bytes": 334
+    },
+    {
+      "path": "experiment_data\\gui_mapping.csv",
+      "sha256": "07A9E1110C5825DEE3A4ECA2F6FD5BA5C2B6BDE26F57511E58A2BAE919A61E7D",
+      "bytes": 23814
+    },
+    {
+      "path": "experiment_data\\selected_requirements.json",
+      "sha256": "A680EF89131220D330A0AC0B4A2ACDC169A7B6BCC5DCB3820B8C79CDEB978C81",
+      "bytes": 102
+    },
+    {
+      "path": "rubrics\\qi_lan_v2.json",
+      "sha256": "E8C8CABF5680CD211C5B48E2ECF50049E1D42253D379D896F80AC3D3646C3B17",
+      "bytes": 29116
+    }
+  ]
+}

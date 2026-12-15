@@ -1,0 +1,29 @@
+I want to build an Android Developer Documentation website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the central overview for Android development resources, tools, platform innovations, Google Play, and the Android developer community.
+
+The Homepage has a main navigation menu at the top with the labels Essentials, Design & Plan, Develop, Google Play, and Community. It also includes a prominent hero area highlighting the latest agentic updates in Android Studio Otter 3, with visible “Learn more” and “Download” buttons.
+
+The Homepage should clearly present:
+
+• Action cards for downloading Android Studio builds, opening the Play Console, and viewing the latest Android Studio updates.
+
+• Developer centers for Productivity apps, Social & messaging apps, Camera & media apps, and Health & fitness apps, each with a “Learn more” button.
+
+• A Platform innovations section highlighting Android 16, Media 1.8.0, Wear OS 6, and Watch Faces.
+
+• A Tools updates section featuring Android Studio Otter 2 and Android Studio Giraffe.
+
+• An “Explore more” section with cards for Developer guides, Sample code, Quality guidelines, and Distribute your app.
+
+• A latest news area with Android developer articles.
+
+• A latest videos area with Android development and tooling content.
+
+The Homepage should also provide a concise overview of important Android resources, including Android Studio, Jetpack Compose, Kotlin, Jetpack Libraries, Android API reference, Samples, Google Play resources, and guides for building apps across multiple form factors.
+
+The page should include visible calls to action such as “Download Android Studio,” “Learn more,” and “Download,” while keeping the content organized as a single-page documentation overview.
+
+The Homepage should have a consistent footer with social links for X, YouTube, and LinkedIn, plus grouped resource links under MORE ANDROID, DISCOVER, ANDROID SERVICE, RELEASES, DOCUMENTATION AND DOWNLOADS, and SUPPORT. It should also include a language selector.
+
+The Homepage serves as the central overview of Android Developers and presents current platform updates, development tools, learning resources, app category guidance, news, and videos within a single-page interface.

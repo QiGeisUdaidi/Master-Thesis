@@ -1,0 +1,35 @@
+I want to build a FOERSTER Group website.
+
+When someone opens the site, they arrive at the Homepage, which serves as the main entry point for FOERSTER, a non-destructive testing technology company with the tagline “We make the hidden visible.”
+
+The Homepage has a main navigation menu at the top with the labels Industries & Technologies, Applications, Products, Service & Solutions, and Company. These labels should be presented as part of the website’s primary visual navigation.
+
+The Homepage should introduce FOERSTER’s three main business areas:
+
+• Non-Destructive Testing (NDT)
+
+• Detection
+
+• Inspection
+
+The Homepage should clearly present:
+
+• FOERSTER’s role as a technology company developing solutions that make hidden conditions visible.
+
+• An Industries & Technologies overview featuring the industry names Aerospace, Archeology, Automotive, Defence, Explosive Ordnance Detection, Fasteners, Medical Technology, Metals, Oil and Gas, Petrochemicals, and Research and Education. Each industry should be represented by a visual card with an image and title.
+
+• A Products overview with a “PRODUCT PORTFOLIO” section featuring BARPROOF, CIRCOGRAPH, DEFECTOMAT, DEFECTOMAT PRODUCT FAMILY, DEFECTOSCOP FM, MAGNETOMAT D, MAGNETOSCOP, ROTAMAT, and TRANSPOFLUX. Each product should appear as a visual card with an image, product name, and brief description.
+
+• A Service Portfolio overview with visual cards for Calibration & Verification, Maintenance and Repair, and Commissioning. Each card should include an image and a “LEARN MORE” label.
+
+• An About FOERSTER introduction explaining that the company has been developing technologies since 1948, growing from a scientific vision into a global leader in non-destructive testing, detection, and magnetic field measurement.
+
+• The company themes “A Legacy of Precision. A Future of Innovation” and “CORPORATE PHILOSOPHY.”
+
+• A “DOWNLOADS” area and a “DISCOVER MORE ABOUT FOERSTER” section featuring the labels HISTORY, FOERSTER WORLDWIDE, and FOERSTER NEWS.
+
+• A contact area with clearly separated sales and service contact options.
+
+The Homepage should use a professional, technology-focused visual style with strong imagery, structured content cards, clear section headings, and prominent FOERSTER branding.
+
+The Homepage serves as the central overview of FOERSTER’s industries, technologies, products, services, and company identity within a single-page interface.
